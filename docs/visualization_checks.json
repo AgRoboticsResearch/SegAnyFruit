@@ -1,0 +1,59 @@
+{
+  "passed": true,
+  "presentation": "Root assets folder; inline animated GIFs and image gallery in README; full MP4 links; no separate player page",
+  "in_domain_videos": 4,
+  "ood_videos": 3,
+  "video_copies_byte_identical": true,
+  "local_markdown_links_verified": 32,
+  "animated_previews": [
+    {
+      "title": "Blueberry",
+      "frames": 32,
+      "width": 180,
+      "height": 320,
+      "preview_MiB": 1.13
+    },
+    {
+      "title": "Bayberry",
+      "frames": 32,
+      "width": 420,
+      "height": 236,
+      "preview_MiB": 2.29
+    },
+    {
+      "title": "Peach",
+      "frames": 32,
+      "width": 180,
+      "height": 320,
+      "preview_MiB": 1.45
+    },
+    {
+      "title": "Strawberry",
+      "frames": 32,
+      "width": 420,
+      "height": 236,
+      "preview_MiB": 1.74
+    },
+    {
+      "title": "Citrus",
+      "frames": 32,
+      "width": 180,
+      "height": 320,
+      "preview_MiB": 1.1
+    },
+    {
+      "title": "Durian and banana",
+      "frames": 32,
+      "width": 180,
+      "height": 320,
+      "preview_MiB": 1.01
+    },
+    {
+      "title": "Pear",
+      "frames": 32,
+      "width": 180,
+      "height": 320,
+      "preview_MiB": 1.22
+    }
+  ]
+}

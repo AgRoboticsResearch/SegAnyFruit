@@ -1,0 +1,26 @@
+{
+  "rf-detr": {
+    "url": "https://github.com/roboflow/rf-detr.git",
+    "commit": "5b22dfc0940697ce1abdfa681a5f7392b3eddbfb"
+  },
+  "ultralytics": {
+    "url": "https://github.com/ultralytics/ultralytics.git",
+    "commit": "a09794f732a104be560a2babe7a8d145f740d271"
+  },
+  "sam2": {
+    "url": "https://github.com/facebookresearch/sam2.git",
+    "commit": "b7a9c29f196edff0eb54dbe14588d7ae5e3dde28"
+  },
+  "detectron2": {
+    "url": "https://github.com/facebookresearch/detectron2.git",
+    "commit": "a2f4a8771ab77e8411c26b27f24f9489a28a2453"
+  },
+  "Mask2Former": {
+    "url": "https://github.com/facebookresearch/Mask2Former.git",
+    "commit": "9b0651c6c1d5b3af2e6da0589b719c514ec0d69a"
+  },
+  "dinov3": {
+    "url": "https://github.com/facebookresearch/dinov3.git",
+    "commit": "6876159a11b4df116f30f667f8c9888617df0751"
+  }
+}

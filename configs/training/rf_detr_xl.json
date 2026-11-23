@@ -1,0 +1,28 @@
+{
+  "common": {
+    "patience": 5,
+    "weight_decay": 0.0005
+  },
+  "pre": {
+    "epochs": 1,
+    "global_batch": 32,
+    "resolution": 624,
+    "lr": 0.0001,
+    "encoder_lr": 1e-05,
+    "training_images": 1500000
+  },
+  "mid": {
+    "epochs": 20,
+    "global_batch": 160,
+    "resolution": 624,
+    "lr": 5e-05,
+    "encoder_lr": 5e-06
+  },
+  "post": {
+    "epochs": 60,
+    "global_batch": 128,
+    "resolution": 624,
+    "lr": 5e-05,
+    "encoder_lr": 5e-06
+  }
+}

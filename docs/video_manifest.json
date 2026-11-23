@@ -1,0 +1,226 @@
+[
+  {
+    "group": "in_domain",
+    "index": 1,
+    "destination": "assets/in_domain_01.mp4",
+    "preview": "assets/in_domain_01.gif",
+    "metadata": {
+      "programs": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1080,
+          "height": 1920,
+          "avg_frame_rate": "9015/151"
+        }
+      ],
+      "format": {
+        "duration": "10.067000"
+      }
+    },
+    "adaptation": "Original visualization video with an anonymous filename; encoded video stream unchanged.",
+    "title": "Blueberry",
+    "preview_settings": {
+      "start_seconds": 1,
+      "duration_seconds": 4,
+      "fps": 8,
+      "max_width": 420,
+      "max_height": 320,
+      "loop": true
+    },
+    "sha256": "61724cad1a8972bb481cdce1afdd98fbc55cf9732f9097c14c4666375be9d765"
+  },
+  {
+    "group": "in_domain",
+    "index": 2,
+    "destination": "assets/in_domain_02.mp4",
+    "preview": "assets/in_domain_02.gif",
+    "metadata": {
+      "programs": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720,
+          "avg_frame_rate": "179/6"
+        }
+      ],
+      "format": {
+        "duration": "12.503000"
+      }
+    },
+    "adaptation": "Original visualization video with an anonymous filename; encoded video stream unchanged.",
+    "title": "Bayberry",
+    "preview_settings": {
+      "start_seconds": 1,
+      "duration_seconds": 4,
+      "fps": 8,
+      "max_width": 420,
+      "max_height": 320,
+      "loop": true
+    },
+    "sha256": "be2c34449b3c183086a60d77feaf4b76448535f6b01d59a934bd4cade296b81c"
+  },
+  {
+    "group": "in_domain",
+    "index": 3,
+    "destination": "assets/in_domain_03.mp4",
+    "preview": "assets/in_domain_03.gif",
+    "metadata": {
+      "programs": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1080,
+          "height": 1920,
+          "avg_frame_rate": "30/1"
+        }
+      ],
+      "format": {
+        "duration": "13.534000"
+      }
+    },
+    "adaptation": "Original visualization video with an anonymous filename; encoded video stream unchanged.",
+    "title": "Peach",
+    "preview_settings": {
+      "start_seconds": 1,
+      "duration_seconds": 4,
+      "fps": 8,
+      "max_width": 420,
+      "max_height": 320,
+      "loop": true
+    },
+    "sha256": "98091643ca1f5a1fdfe7f9e46ce2104bba1ad52e73dda57fea5e7d08e8e35632"
+  },
+  {
+    "group": "in_domain",
+    "index": 4,
+    "destination": "assets/in_domain_04.mp4",
+    "preview": "assets/in_domain_04.gif",
+    "metadata": {
+      "programs": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "30/1"
+        }
+      ],
+      "format": {
+        "duration": "11.300000"
+      }
+    },
+    "adaptation": "Original visualization video with an anonymous filename; encoded video stream unchanged.",
+    "title": "Strawberry",
+    "preview_settings": {
+      "start_seconds": 1,
+      "duration_seconds": 4,
+      "fps": 8,
+      "max_width": 420,
+      "max_height": 320,
+      "loop": true
+    },
+    "sha256": "4fefdc62931f73bec76bb1b04924d9d344dc4ca8f1acb429cb8ecc1622c501da"
+  },
+  {
+    "group": "ood",
+    "index": 1,
+    "destination": "assets/ood_01.mp4",
+    "preview": "assets/ood_01.gif",
+    "metadata": {
+      "programs": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 720,
+          "height": 1280,
+          "avg_frame_rate": "2265/76"
+        }
+      ],
+      "format": {
+        "duration": "20.267000"
+      }
+    },
+    "adaptation": "Original visualization video with an anonymous filename; encoded video stream unchanged.",
+    "title": "Citrus",
+    "preview_settings": {
+      "start_seconds": 1,
+      "duration_seconds": 4,
+      "fps": 8,
+      "max_width": 420,
+      "max_height": 320,
+      "loop": true
+    },
+    "sha256": "6692faf9dae70fa6ecf7b15e82f91cab6130d7d3b6af0da786403713ff44bcb2"
+  },
+  {
+    "group": "ood",
+    "index": 2,
+    "destination": "assets/ood_02.mp4",
+    "preview": "assets/ood_02.gif",
+    "metadata": {
+      "programs": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 720,
+          "height": 1280,
+          "avg_frame_rate": "30/1"
+        }
+      ],
+      "format": {
+        "duration": "9.600000"
+      }
+    },
+    "adaptation": "Original visualization video with an anonymous filename; encoded video stream unchanged.",
+    "title": "Durian and banana",
+    "preview_settings": {
+      "start_seconds": 1,
+      "duration_seconds": 4,
+      "fps": 8,
+      "max_width": 420,
+      "max_height": 320,
+      "loop": true
+    },
+    "sha256": "a7b79ece3679f9b6d7db5f90e7d19aaaac2a65fd4eee4b1aef8a22e67c9b622d"
+  },
+  {
+    "group": "ood",
+    "index": 3,
+    "destination": "assets/ood_03.mp4",
+    "preview": "assets/ood_03.gif",
+    "metadata": {
+      "programs": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 720,
+          "height": 1280,
+          "avg_frame_rate": "30/1"
+        }
+      ],
+      "format": {
+        "duration": "12.067000"
+      }
+    },
+    "adaptation": "Original visualization video with an anonymous filename; encoded video stream unchanged.",
+    "title": "Pear",
+    "preview_settings": {
+      "start_seconds": 1,
+      "duration_seconds": 4,
+      "fps": 8,
+      "max_width": 420,
+      "max_height": 320,
+      "loop": true
+    },
+    "sha256": "11e625727f9b3a746ec9db39f8a7799d60d29d223a450db7a817441eca1c4723"
+  }
+]

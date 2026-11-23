@@ -1,0 +1,5360 @@
+{
+  "blueberry": {
+    "display_name": "蓝莓",
+    "output_subdir": "blueberry",
+    "search_keywords": {
+      "multilingual": [
+        "blueberry",
+        "blueberries",
+        "蓝莓",
+        "ブルーベリー",
+        "블루베리",
+        "myrtille",
+        "Heidelbeere",
+        "arándano azul",
+        "Vaccinium corymbosum",
+        "highbush blueberry"
+      ],
+      "cultivation": [
+        "blueberry bush orchard",
+        "blueberry greenhouse farming",
+        "blueberry hydroponic cultivation",
+        "blueberry picking garden"
+      ],
+      "condition": [
+        "unripe green blueberry",
+        "overripe blueberry mold",
+        "dried blueberry",
+        "blueberry cross section"
+      ]
+    },
+    "flickr_keywords": [
+      "blueberry",
+      "blueberries",
+      "蓝莓",
+      "ブルーベリー",
+      "블루베리",
+      "blueberry bush",
+      "blueberry harvest"
+    ],
+    "gbif_taxon_name": "Vaccinium corymbosum",
+    "inat_taxon_name": "Vaccinium corymbosum",
+    "scientific_name": "Vaccinium corymbosum"
+  },
+  "mulberry": {
+    "display_name": "桑葚",
+    "output_subdir": "mulberry",
+    "search_keywords": {
+      "multilingual": [
+        "mulberry",
+        "mulberries",
+        "桑葚",
+        "桑椹",
+        "マルベリー",
+        "桑の実",
+        "뽕나무 열매",
+        "mûre de mûrier",
+        "Maulbeere",
+        "mora de morera",
+        "Morus alba"
+      ],
+      "cultivation": [
+        "mulberry tree orchard",
+        "mulberry fruit harvest",
+        "mulberry garden picking",
+        "mulberry tree pruning"
+      ],
+      "condition": [
+        "unripe green mulberry",
+        "overripe mulberry dark",
+        "dried mulberry",
+        "mulberry stain juice"
+      ]
+    },
+    "flickr_keywords": [
+      "mulberry",
+      "mulberries",
+      "桑葚",
+      "マルベリー",
+      "뽕나무",
+      "mulberry tree fruit",
+      "mulberry harvest",
+      "black mulberry"
+    ],
+    "gbif_taxon_name": "Morus alba",
+    "inat_taxon_name": "Morus alba",
+    "scientific_name": "Morus alba"
+  },
+  "cherry": {
+    "display_name": "樱桃",
+    "output_subdir": "cherry",
+    "search_keywords": {
+      "multilingual": [
+        "cherry",
+        "cherries",
+        "樱桃",
+        "車厘子",
+        "さくらんぼ",
+        "체리",
+        "cerise",
+        "Kirsche",
+        "cereza",
+        "Prunus avium",
+        "sweet cherry"
+      ],
+      "cultivation": [
+        "cherry orchard",
+        "cherry tree greenhouse",
+        "cherry picking farm",
+        "cherry blossom fruit"
+      ],
+      "condition": [
+        "unripe green cherry",
+        "overripe split cherry",
+        "cherry cross section pit",
+        "rain cracked cherry"
+      ]
+    },
+    "flickr_keywords": [
+      "cherry",
+      "cherries",
+      "樱桃",
+      "さくらんぼ",
+      "체리",
+      "cherry tree",
+      "cherry harvest",
+      "sweet cherry",
+      "red cherry"
+    ],
+    "gbif_taxon_name": "Prunus avium",
+    "inat_taxon_name": "Prunus avium",
+    "scientific_name": "Prunus avium"
+  },
+  "grape_green": {
+    "display_name": "青葡萄",
+    "output_subdir": "grape/green_grape",
+    "search_keywords": {
+      "multilingual": [
+        "green grape",
+        "green grapes",
+        "white grape",
+        "青葡萄",
+        "绿葡萄",
+        "マスカット",
+        "青ぶどう",
+        "청포도",
+        "raisin vert",
+        "grüne Traube",
+        "uva verde",
+        "Vitis vinifera"
+      ],
+      "cultivation": [
+        "green grape vineyard",
+        "table grape greenhouse",
+        "grape trellis cultivation",
+        "grape harvest picking"
+      ],
+      "condition": [
+        "unripe small green grape",
+        "overripe wrinkled grape",
+        "grape bunch on vine",
+        "seedless green grape"
+      ]
+    },
+    "flickr_keywords": [
+      "green grape",
+      "green grapes",
+      "青葡萄",
+      "マスカット",
+      "청포도",
+      "white grape",
+      "grape vineyard",
+      "table grape",
+      "muscat grape"
+    ],
+    "gbif_taxon_name": "Vitis vinifera",
+    "inat_taxon_name": "Vitis vinifera",
+    "scientific_name": "Vitis vinifera"
+  },
+  "grape_purple": {
+    "display_name": "紫葡萄",
+    "output_subdir": "grape/purple_grape",
+    "search_keywords": {
+      "multilingual": [
+        "purple grape",
+        "purple grapes",
+        "red grape",
+        "black grape",
+        "紫葡萄",
+        "巨峰葡萄",
+        "ぶどう",
+        "巨峰",
+        "포도",
+        "raisin noir",
+        "blaue Traube",
+        "uva negra",
+        "Vitis vinifera"
+      ],
+      "cultivation": [
+        "purple grape vineyard",
+        "grape greenhouse farming",
+        "grape trellis arbor",
+        "grape harvest cluster"
+      ],
+      "condition": [
+        "unripe green-purple grape",
+        "overripe shriveled grape",
+        "grape bunch mold botrytis",
+        "concord grape juice"
+      ]
+    },
+    "flickr_keywords": [
+      "purple grape",
+      "red grape",
+      "紫葡萄",
+      "巨峰",
+      "ぶどう",
+      "포도",
+      "grape vineyard",
+      "black grape",
+      "grape cluster"
+    ],
+    "gbif_taxon_name": "Vitis vinifera",
+    "inat_taxon_name": "Vitis vinifera",
+    "scientific_name": "Vitis vinifera"
+  },
+  "apple": {
+    "display_name": "苹果",
+    "output_subdir": "apple",
+    "search_keywords": {
+      "multilingual": [
+        "apple",
+        "apples",
+        "苹果",
+        "りんご",
+        "リンゴ",
+        "사과",
+        "pomme",
+        "Apfel",
+        "manzana",
+        "Malus domestica",
+        "red apple",
+        "green apple",
+        "Fuji apple"
+      ],
+      "cultivation": [
+        "apple orchard",
+        "apple tree greenhouse",
+        "apple picking farm",
+        "apple espalier training"
+      ],
+      "condition": [
+        "unripe green apple",
+        "overripe bruised apple",
+        "apple cross section seeds",
+        "apple scab disease"
+      ]
+    },
+    "flickr_keywords": [
+      "apple",
+      "apples",
+      "苹果",
+      "りんご",
+      "사과",
+      "apple orchard",
+      "red apple",
+      "green apple",
+      "apple harvest"
+    ],
+    "gbif_taxon_name": "Malus domestica",
+    "inat_taxon_name": "Malus domestica",
+    "scientific_name": "Malus domestica"
+  },
+  "pear": {
+    "display_name": "梨",
+    "output_subdir": "pear",
+    "search_keywords": {
+      "multilingual": [
+        "pear",
+        "pears",
+        "梨",
+        "梨子",
+        "なし",
+        "洋梨",
+        "배",
+        "poire",
+        "Birne",
+        "pera",
+        "Pyrus pyrifolia",
+        "Pyrus communis",
+        "Asian pear",
+        "Chinese pear"
+      ],
+      "cultivation": [
+        "pear orchard",
+        "pear tree espalier",
+        "pear greenhouse cultivation",
+        "pear picking garden"
+      ],
+      "condition": [
+        "unripe hard green pear",
+        "overripe soft brown pear",
+        "pear cross section core",
+        "pear rust disease"
+      ]
+    },
+    "flickr_keywords": [
+      "pear",
+      "pears",
+      "梨",
+      "なし",
+      "배",
+      "Asian pear",
+      "pear tree",
+      "pear orchard",
+      "pear harvest"
+    ],
+    "gbif_taxon_name": "Pyrus",
+    "inat_taxon_name": "Pyrus",
+    "scientific_name": "Pyrus"
+  },
+  "loquat": {
+    "display_name": "枇杷",
+    "output_subdir": "loquat",
+    "search_keywords": {
+      "multilingual": [
+        "loquat",
+        "loquats",
+        "枇杷",
+        "びわ",
+        "ビワ",
+        "비파",
+        "nèfle du Japon",
+        "Japanische Wollmispel",
+        "níspero japonés",
+        "Eriobotrya japonica"
+      ],
+      "cultivation": [
+        "loquat tree orchard",
+        "loquat fruit harvest",
+        "loquat garden picking",
+        "loquat tree pruning"
+      ],
+      "condition": [
+        "unripe green loquat",
+        "overripe soft loquat",
+        "loquat peeled flesh",
+        "loquat seed inside"
+      ]
+    },
+    "flickr_keywords": [
+      "loquat",
+      "loquats",
+      "枇杷",
+      "びわ",
+      "비파",
+      "loquat tree",
+      "loquat fruit",
+      "Eriobotrya japonica"
+    ],
+    "gbif_taxon_name": "Eriobotrya japonica",
+    "inat_taxon_name": "Eriobotrya japonica",
+    "scientific_name": "Eriobotrya japonica"
+  },
+  "orange": {
+    "display_name": "橙子",
+    "output_subdir": "orange",
+    "search_keywords": {
+      "multilingual": [
+        "orange",
+        "oranges",
+        "橙子",
+        "脐橙",
+        "オレンジ",
+        "오렌지",
+        "orange fruit",
+        "Citrus sinensis",
+        "navel orange",
+        "naranja",
+        "Apfelsine"
+      ],
+      "cultivation": [
+        "orange grove orchard",
+        "orange tree greenhouse",
+        "orange picking harvest",
+        "citrus farming irrigation"
+      ],
+      "condition": [
+        "unripe green orange",
+        "overripe dried orange",
+        "orange cross section sliced",
+        "orange peel mold"
+      ]
+    },
+    "flickr_keywords": [
+      "orange",
+      "oranges",
+      "橙子",
+      "オレンジ",
+      "오렌지",
+      "orange tree",
+      "orange grove",
+      "navel orange",
+      "citrus fruit"
+    ],
+    "gbif_taxon_name": "Citrus sinensis",
+    "inat_taxon_name": "Citrus sinensis",
+    "scientific_name": "Citrus sinensis"
+  },
+  "mandarin": {
+    "display_name": "柑橘",
+    "output_subdir": "citrus/mandarin",
+    "search_keywords": {
+      "multilingual": [
+        "mandarin",
+        "mandarin orange",
+        "tangerine",
+        "柑橘",
+        "橘子",
+        "みかん",
+        "귤",
+        "mandarine",
+        "Mandarine",
+        "mandarina",
+        "Citrus reticulata",
+        "clementine"
+      ],
+      "cultivation": [
+        "mandarin orchard grove",
+        "mandarin greenhouse farming",
+        "citrus tree cultivation",
+        "mandarin harvest picking"
+      ],
+      "condition": [
+        "unripe green mandarin",
+        "overripe soft mandarin",
+        "mandarin peeled segments",
+        "mandarin peel dried chenpi"
+      ]
+    },
+    "flickr_keywords": [
+      "mandarin",
+      "tangerine",
+      "柑橘",
+      "橘子",
+      "みかん",
+      "귤",
+      "mandarin orange",
+      "clementine",
+      "citrus fruit"
+    ],
+    "gbif_taxon_name": "Citrus reticulata",
+    "inat_taxon_name": "Citrus reticulata",
+    "scientific_name": "Citrus reticulata"
+  },
+  "dekopon": {
+    "display_name": "丑橘",
+    "output_subdir": "citrus/dekopon",
+    "search_keywords": {
+      "multilingual": [
+        "dekopon",
+        "sumo citrus",
+        "sumo mandarin",
+        "丑橘",
+        "不知火",
+        "デコポン",
+        "한라봉",
+        "dekopon agrume",
+        "Shiranui citrus",
+        "Citrus reticulata",
+        "ugly orange"
+      ],
+      "cultivation": [
+        "dekopon orchard cultivation",
+        "dekopon greenhouse farming",
+        "sumo citrus tree harvest",
+        "dekopon grafting"
+      ],
+      "condition": [
+        "unripe green dekopon",
+        "overripe soft dekopon",
+        "dekopon peeled flesh",
+        "dekopon bumpy skin"
+      ]
+    },
+    "flickr_keywords": [
+      "dekopon",
+      "sumo citrus",
+      "丑橘",
+      "不知火",
+      "デコポン",
+      "한라봉",
+      "Shiranui",
+      "ugly mandarin"
+    ],
+    "gbif_taxon_name": "Citrus reticulata",
+    "inat_taxon_name": "Citrus reticulata",
+    "scientific_name": "Citrus reticulata 'Shiranui'"
+  },
+  "baba_orange": {
+    "display_name": "粑粑柑",
+    "output_subdir": "citrus/baba_orange",
+    "search_keywords": {
+      "multilingual": [
+        "baba orange",
+        "耙耙柑",
+        "粑粑柑",
+        "春见柑橘",
+        "春見",
+        "Harumi tangor",
+        "はるみ",
+        "春見タンゴール",
+        "하루미",
+        "Citrus reticulata",
+        "chunjian tangor"
+      ],
+      "cultivation": [
+        "baba orange orchard",
+        "spring tangor greenhouse",
+        "citrus tangor cultivation",
+        "Harumi tangor harvest"
+      ],
+      "condition": [
+        "unripe green baba orange",
+        "overripe soft baba orange",
+        "baba orange peeled juicy",
+        "baba orange thin skin"
+      ]
+    },
+    "flickr_keywords": [
+      "粑粑柑",
+      "耙耙柑",
+      "春见",
+      "Harumi tangor",
+      "はるみ",
+      "spring tangor",
+      "citrus tangor"
+    ],
+    "gbif_taxon_name": "Citrus reticulata",
+    "inat_taxon_name": "Citrus reticulata",
+    "scientific_name": "Citrus reticulata"
+  },
+  "sugar_tangerine": {
+    "display_name": "砂糖橘",
+    "output_subdir": "citrus/sugar_tangerine",
+    "search_keywords": {
+      "multilingual": [
+        "sugar tangerine",
+        "sugar mandarin",
+        "砂糖橘",
+        "沙糖桔",
+        "金秋砂糖桔",
+        "砂糖きんかん",
+        "사탕귤",
+        "mandarine sucrée",
+        "Citrus reticulata",
+        "small sweet mandarin"
+      ],
+      "cultivation": [
+        "sugar tangerine orchard",
+        "sugar tangerine greenhouse",
+        "small mandarin tree farming",
+        "sugar tangerine harvest"
+      ],
+      "condition": [
+        "unripe green sugar tangerine",
+        "overripe sugar tangerine",
+        "sugar tangerine peeled",
+        "sugar tangerine cluster branch"
+      ]
+    },
+    "flickr_keywords": [
+      "砂糖橘",
+      "沙糖桔",
+      "sugar tangerine",
+      "sugar mandarin",
+      "small mandarin",
+      "sweet tangerine",
+      "citrus"
+    ],
+    "gbif_taxon_name": "Citrus reticulata",
+    "inat_taxon_name": "Citrus reticulata",
+    "scientific_name": "Citrus reticulata"
+  },
+  "lemon": {
+    "display_name": "柠檬",
+    "output_subdir": "lemon",
+    "search_keywords": {
+      "multilingual": [
+        "lemon",
+        "lemons",
+        "柠檬",
+        "レモン",
+        "레몬",
+        "citron",
+        "Zitrone",
+        "limón",
+        "Citrus limon",
+        "Meyer lemon",
+        "Eureka lemon"
+      ],
+      "cultivation": [
+        "lemon tree orchard",
+        "lemon greenhouse farming",
+        "lemon grove harvest",
+        "potted lemon tree"
+      ],
+      "condition": [
+        "unripe green lemon",
+        "overripe yellow brown lemon",
+        "lemon sliced cross section",
+        "lemon zest peel"
+      ]
+    },
+    "flickr_keywords": [
+      "lemon",
+      "lemons",
+      "柠檬",
+      "レモン",
+      "레몬",
+      "lemon tree",
+      "lemon grove",
+      "citrus lemon",
+      "lemon slice"
+    ],
+    "gbif_taxon_name": "Citrus limon",
+    "inat_taxon_name": "Citrus limon",
+    "scientific_name": "Citrus limon"
+  },
+  "peach": {
+    "display_name": "桃子",
+    "output_subdir": "peach",
+    "search_keywords": {
+      "multilingual": [
+        "peach",
+        "peaches",
+        "桃子",
+        "水蜜桃",
+        "もも",
+        "モモ",
+        "복숭아",
+        "pêche",
+        "Pfirsich",
+        "melocotón",
+        "Prunus persica",
+        "white peach",
+        "yellow peach"
+      ],
+      "cultivation": [
+        "peach orchard",
+        "peach tree greenhouse",
+        "peach picking farm",
+        "peach tree pruning espalier"
+      ],
+      "condition": [
+        "unripe hard green peach",
+        "overripe bruised peach",
+        "peach cross section pit",
+        "peach leaf curl disease"
+      ]
+    },
+    "flickr_keywords": [
+      "peach",
+      "peaches",
+      "桃子",
+      "もも",
+      "복숭아",
+      "peach tree",
+      "peach orchard",
+      "white peach",
+      "peach harvest"
+    ],
+    "gbif_taxon_name": "Prunus persica",
+    "inat_taxon_name": "Prunus persica",
+    "scientific_name": "Prunus persica"
+  },
+  "plum": {
+    "display_name": "李子",
+    "output_subdir": "plum",
+    "search_keywords": {
+      "multilingual": [
+        "plum",
+        "plums",
+        "李子",
+        "李",
+        "すもも",
+        "プラム",
+        "자두",
+        "prune",
+        "Pflaume",
+        "ciruela",
+        "Prunus salicina",
+        "Chinese plum"
+      ],
+      "cultivation": [
+        "plum orchard",
+        "plum tree greenhouse",
+        "plum harvest picking",
+        "plum tree pruning"
+      ],
+      "condition": [
+        "unripe green plum",
+        "overripe soft plum",
+        "plum cross section pit",
+        "plum skin bloom"
+      ]
+    },
+    "flickr_keywords": [
+      "plum",
+      "plums",
+      "李子",
+      "すもも",
+      "자두",
+      "plum tree",
+      "plum orchard",
+      "Chinese plum",
+      "plum harvest"
+    ],
+    "gbif_taxon_name": "Prunus salicina",
+    "inat_taxon_name": "Prunus salicina",
+    "scientific_name": "Prunus salicina"
+  },
+  "banana": {
+    "display_name": "香蕉",
+    "output_subdir": "banana",
+    "search_keywords": {
+      "multilingual": [
+        "banana",
+        "bananas",
+        "香蕉",
+        "バナナ",
+        "바나나",
+        "banane",
+        "Banane",
+        "plátano",
+        "Musa acuminata",
+        "Cavendish banana",
+        "plantain"
+      ],
+      "cultivation": [
+        "banana plantation farm",
+        "banana greenhouse tropical",
+        "banana bunch harvest",
+        "banana tree cultivation"
+      ],
+      "condition": [
+        "unripe green banana",
+        "overripe brown spotted banana",
+        "banana peeled sliced",
+        "banana bunch ripening"
+      ]
+    },
+    "flickr_keywords": [
+      "banana",
+      "bananas",
+      "香蕉",
+      "バナナ",
+      "바나나",
+      "banana tree",
+      "banana plantation",
+      "banana bunch",
+      "tropical fruit"
+    ],
+    "gbif_taxon_name": "Musa acuminata",
+    "inat_taxon_name": "Musa acuminata",
+    "scientific_name": "Musa acuminata"
+  },
+  "mango": {
+    "display_name": "芒果",
+    "output_subdir": "mango",
+    "search_keywords": {
+      "multilingual": [
+        "mango",
+        "mangoes",
+        "mangos",
+        "芒果",
+        "マンゴー",
+        "망고",
+        "mangue",
+        "Mango",
+        "Mangifera indica",
+        "Alphonso mango",
+        "Thai mango"
+      ],
+      "cultivation": [
+        "mango orchard plantation",
+        "mango tree greenhouse",
+        "mango harvest picking",
+        "mango grafting cultivation"
+      ],
+      "condition": [
+        "unripe green mango",
+        "overripe soft mango brown spots",
+        "mango sliced cross section",
+        "mango anthracnose disease"
+      ]
+    },
+    "flickr_keywords": [
+      "mango",
+      "mangoes",
+      "芒果",
+      "マンゴー",
+      "망고",
+      "mango tree",
+      "mango fruit",
+      "tropical mango",
+      "mango harvest"
+    ],
+    "gbif_taxon_name": "Mangifera indica",
+    "inat_taxon_name": "Mangifera indica",
+    "scientific_name": "Mangifera indica"
+  },
+  "lychee": {
+    "display_name": "荔枝",
+    "output_subdir": "lychee",
+    "search_keywords": {
+      "multilingual": [
+        "lychee",
+        "litchi",
+        "lychees",
+        "荔枝",
+        "ライチ",
+        "リーチ",
+        "리치",
+        "letchi",
+        "Litschi",
+        "Litchi chinensis",
+        "lichi",
+        "lichee"
+      ],
+      "cultivation": [
+        "lychee orchard grove",
+        "lychee tree farm",
+        "lychee harvest cluster",
+        "lychee greenhouse tropical"
+      ],
+      "condition": [
+        "unripe green lychee",
+        "overripe brown lychee",
+        "lychee peeled translucent flesh",
+        "dried lychee"
+      ]
+    },
+    "flickr_keywords": [
+      "lychee",
+      "litchi",
+      "荔枝",
+      "ライチ",
+      "리치",
+      "lychee tree",
+      "lychee fruit",
+      "lychee harvest",
+      "litchi chinensis"
+    ],
+    "gbif_taxon_name": "Litchi chinensis",
+    "inat_taxon_name": "Litchi chinensis",
+    "scientific_name": "Litchi chinensis"
+  },
+  "longan": {
+    "display_name": "龙眼",
+    "output_subdir": "longan",
+    "search_keywords": {
+      "multilingual": [
+        "longan",
+        "longans",
+        "龙眼",
+        "桂圆",
+        "リュウガン",
+        "용안",
+        "longane",
+        "Longan",
+        "Dimocarpus longan",
+        "dragon eye fruit"
+      ],
+      "cultivation": [
+        "longan orchard farm",
+        "longan tree grove",
+        "longan harvest cluster",
+        "longan tropical cultivation"
+      ],
+      "condition": [
+        "unripe green longan",
+        "overripe brown longan",
+        "longan peeled translucent flesh",
+        "dried longan guiyuan"
+      ]
+    },
+    "flickr_keywords": [
+      "longan",
+      "龙眼",
+      "桂圆",
+      "リュウガン",
+      "용안",
+      "longan tree",
+      "longan fruit",
+      "dragon eye fruit"
+    ],
+    "gbif_taxon_name": "Dimocarpus longan",
+    "inat_taxon_name": "Dimocarpus longan",
+    "scientific_name": "Dimocarpus longan"
+  },
+  "papaya": {
+    "display_name": "木瓜",
+    "output_subdir": "papaya",
+    "search_keywords": {
+      "multilingual": [
+        "papaya",
+        "papayas",
+        "木瓜",
+        "パパイヤ",
+        "파파야",
+        "papaye",
+        "Papaya",
+        "Carica papaya",
+        "pawpaw",
+        "tropical papaya"
+      ],
+      "cultivation": [
+        "papaya plantation farm",
+        "papaya greenhouse tropical",
+        "papaya tree harvest",
+        "papaya garden cultivation"
+      ],
+      "condition": [
+        "unripe green papaya",
+        "overripe soft papaya",
+        "papaya cross section seeds",
+        "papaya ringspot virus"
+      ]
+    },
+    "flickr_keywords": [
+      "papaya",
+      "papayas",
+      "木瓜",
+      "パパイヤ",
+      "파파야",
+      "papaya tree",
+      "tropical papaya",
+      "papaya fruit",
+      "Carica papaya"
+    ],
+    "gbif_taxon_name": "Carica papaya",
+    "inat_taxon_name": "Carica papaya",
+    "scientific_name": "Carica papaya"
+  },
+  "passion_fruit": {
+    "display_name": "百香果",
+    "output_subdir": "passion_fruit",
+    "search_keywords": {
+      "multilingual": [
+        "passion fruit",
+        "passionfruit",
+        "百香果",
+        "西番莲",
+        "パッションフルーツ",
+        "패션프루트",
+        "fruit de la passion",
+        "Maracuja",
+        "maracuyá",
+        "Passiflora edulis"
+      ],
+      "cultivation": [
+        "passion fruit vine trellis",
+        "passion fruit greenhouse",
+        "passion fruit farm harvest",
+        "passion fruit climbing cultivation"
+      ],
+      "condition": [
+        "unripe green passion fruit",
+        "overripe wrinkled passion fruit",
+        "passion fruit cross section pulp seeds",
+        "dried passion fruit"
+      ]
+    },
+    "flickr_keywords": [
+      "passion fruit",
+      "passionfruit",
+      "百香果",
+      "パッションフルーツ",
+      "패션프루트",
+      "maracuja",
+      "passion fruit vine",
+      "tropical fruit"
+    ],
+    "gbif_taxon_name": "Passiflora edulis",
+    "inat_taxon_name": "Passiflora edulis",
+    "scientific_name": "Passiflora edulis"
+  },
+  "pineapple": {
+    "display_name": "菠萝",
+    "output_subdir": "pineapple",
+    "search_keywords": {
+      "multilingual": [
+        "pineapple",
+        "pineapples",
+        "菠萝",
+        "凤梨",
+        "パイナップル",
+        "파인애플",
+        "ananas",
+        "Ananas",
+        "piña",
+        "Ananas comosus"
+      ],
+      "cultivation": [
+        "pineapple plantation field",
+        "pineapple farm harvest",
+        "pineapple tropical cultivation",
+        "pineapple greenhouse"
+      ],
+      "condition": [
+        "unripe green pineapple",
+        "overripe fermented pineapple",
+        "pineapple sliced rings",
+        "pineapple crown propagation"
+      ]
+    },
+    "flickr_keywords": [
+      "pineapple",
+      "pineapples",
+      "菠萝",
+      "凤梨",
+      "パイナップル",
+      "파인애플",
+      "ananas",
+      "pineapple plantation",
+      "tropical fruit"
+    ],
+    "gbif_taxon_name": "Ananas comosus",
+    "inat_taxon_name": "Ananas comosus",
+    "scientific_name": "Ananas comosus"
+  },
+  "kiwi": {
+    "display_name": "猕猴桃",
+    "output_subdir": "kiwi",
+    "search_keywords": {
+      "multilingual": [
+        "kiwi",
+        "kiwifruit",
+        "kiwi fruit",
+        "猕猴桃",
+        "奇异果",
+        "キウイ",
+        "キウイフルーツ",
+        "키위",
+        "kiwi frucht",
+        "Actinidia chinensis",
+        "Actinidia deliciosa",
+        "golden kiwi"
+      ],
+      "cultivation": [
+        "kiwi vine trellis orchard",
+        "kiwi greenhouse cultivation",
+        "kiwi farm harvest",
+        "kiwi pergola arbor"
+      ],
+      "condition": [
+        "unripe hard green kiwi",
+        "overripe soft kiwi",
+        "kiwi cross section sliced",
+        "kiwi vine canopy"
+      ]
+    },
+    "flickr_keywords": [
+      "kiwi",
+      "kiwifruit",
+      "猕猴桃",
+      "奇异果",
+      "キウイ",
+      "키위",
+      "kiwi fruit",
+      "golden kiwi",
+      "kiwi vine"
+    ],
+    "gbif_taxon_name": "Actinidia",
+    "inat_taxon_name": "Actinidia",
+    "scientific_name": "Actinidia"
+  },
+  "watermelon": {
+    "display_name": "西瓜",
+    "output_subdir": "watermelon",
+    "search_keywords": {
+      "multilingual": [
+        "watermelon",
+        "watermelons",
+        "西瓜",
+        "スイカ",
+        "수박",
+        "pastèque",
+        "Wassermelone",
+        "sandía",
+        "Citrullus lanatus",
+        "seedless watermelon"
+      ],
+      "cultivation": [
+        "watermelon field farm",
+        "watermelon greenhouse cultivation",
+        "watermelon vine harvest",
+        "watermelon patch garden"
+      ],
+      "condition": [
+        "unripe small watermelon",
+        "overripe cracked watermelon",
+        "watermelon sliced cross section",
+        "watermelon rind"
+      ]
+    },
+    "flickr_keywords": [
+      "watermelon",
+      "watermelons",
+      "西瓜",
+      "スイカ",
+      "수박",
+      "watermelon field",
+      "watermelon slice",
+      "summer fruit"
+    ],
+    "gbif_taxon_name": "Citrullus lanatus",
+    "inat_taxon_name": "Citrullus lanatus",
+    "scientific_name": "Citrullus lanatus"
+  },
+  "cherry_tomato": {
+    "display_name": "圣女果",
+    "output_subdir": "cherry_tomato",
+    "search_keywords": {
+      "multilingual": [
+        "cherry tomato",
+        "cherry tomatoes",
+        "圣女果",
+        "小番茄",
+        "ミニトマト",
+        "プチトマト",
+        "방울토마토",
+        "tomate cerise",
+        "Kirschtomate",
+        "tomate cherry",
+        "Solanum lycopersicum var. cerasiforme"
+      ],
+      "cultivation": [
+        "cherry tomato greenhouse",
+        "cherry tomato hydroponic",
+        "cherry tomato vine trellis",
+        "cherry tomato picking garden"
+      ],
+      "condition": [
+        "unripe green cherry tomato",
+        "overripe split cherry tomato",
+        "cherry tomato cluster vine",
+        "cherry tomato blossom end rot"
+      ]
+    },
+    "flickr_keywords": [
+      "cherry tomato",
+      "cherry tomatoes",
+      "圣女果",
+      "ミニトマト",
+      "방울토마토",
+      "tomato vine",
+      "mini tomato",
+      "red cherry tomato"
+    ],
+    "gbif_taxon_name": "Solanum lycopersicum",
+    "inat_taxon_name": "Solanum lycopersicum",
+    "scientific_name": "Solanum lycopersicum var. cerasiforme"
+  },
+  "tomato": {
+    "display_name": "番茄",
+    "output_subdir": "tomato",
+    "search_keywords": {
+      "multilingual": [
+        "tomato",
+        "tomatoes",
+        "番茄",
+        "西红柿",
+        "トマト",
+        "토마토",
+        "tomate",
+        "Tomate",
+        "Solanum lycopersicum",
+        "heirloom tomato",
+        "beefsteak tomato"
+      ],
+      "cultivation": [
+        "tomato greenhouse farming",
+        "tomato hydroponic cultivation",
+        "tomato vine trellis",
+        "tomato field harvest"
+      ],
+      "condition": [
+        "unripe green tomato",
+        "overripe cracked tomato",
+        "tomato cross section sliced",
+        "tomato blight disease"
+      ]
+    },
+    "flickr_keywords": [
+      "tomato",
+      "tomatoes",
+      "番茄",
+      "西红柿",
+      "トマト",
+      "토마토",
+      "tomato plant",
+      "tomato vine",
+      "red tomato"
+    ],
+    "gbif_taxon_name": "Solanum lycopersicum",
+    "inat_taxon_name": "Solanum lycopersicum",
+    "scientific_name": "Solanum lycopersicum"
+  },
+  "pomegranate": {
+    "display_name": "石榴",
+    "output_subdir": "pomegranate",
+    "search_keywords": {
+      "multilingual": [
+        "pomegranate",
+        "pomegranates",
+        "石榴",
+        "ザクロ",
+        "석류",
+        "grenade",
+        "Granatapfel",
+        "granada",
+        "Punica granatum",
+        "pomegranate arils"
+      ],
+      "cultivation": [
+        "pomegranate orchard",
+        "pomegranate tree garden",
+        "pomegranate harvest farm",
+        "pomegranate greenhouse"
+      ],
+      "condition": [
+        "unripe green pomegranate",
+        "overripe split pomegranate",
+        "pomegranate cross section arils",
+        "dried pomegranate peel"
+      ]
+    },
+    "flickr_keywords": [
+      "pomegranate",
+      "pomegranates",
+      "石榴",
+      "ザクロ",
+      "석류",
+      "pomegranate tree",
+      "pomegranate arils",
+      "pomegranate fruit"
+    ],
+    "gbif_taxon_name": "Punica granatum",
+    "inat_taxon_name": "Punica granatum",
+    "scientific_name": "Punica granatum"
+  },
+  "persimmon": {
+    "display_name": "柿子",
+    "output_subdir": "persimmon",
+    "search_keywords": {
+      "multilingual": [
+        "persimmon",
+        "persimmons",
+        "柿子",
+        "柿",
+        "かき",
+        "カキ",
+        "감",
+        "kaki",
+        "Kaki",
+        "caqui",
+        "Diospyros kaki",
+        "Fuyu persimmon",
+        "Hachiya persimmon"
+      ],
+      "cultivation": [
+        "persimmon orchard",
+        "persimmon tree garden",
+        "persimmon harvest farm",
+        "persimmon greenhouse"
+      ],
+      "condition": [
+        "unripe green persimmon",
+        "overripe soft persimmon",
+        "dried persimmon hoshigaki",
+        "persimmon cross section"
+      ]
+    },
+    "flickr_keywords": [
+      "persimmon",
+      "persimmons",
+      "柿子",
+      "かき",
+      "감",
+      "persimmon tree",
+      "kaki fruit",
+      "dried persimmon",
+      "Diospyros"
+    ],
+    "gbif_taxon_name": "Diospyros kaki",
+    "inat_taxon_name": "Diospyros kaki",
+    "scientific_name": "Diospyros kaki"
+  },
+  "starfruit": {
+    "display_name": "杨桃",
+    "output_subdir": "starfruit",
+    "search_keywords": {
+      "multilingual": [
+        "starfruit",
+        "star fruit",
+        "carambola",
+        "杨桃",
+        "スターフルーツ",
+        "카람볼라",
+        "carambole",
+        "Sternfrucht",
+        "Averrhoa carambola",
+        "five-corner fruit"
+      ],
+      "cultivation": [
+        "starfruit tree orchard",
+        "starfruit tropical farm",
+        "carambola greenhouse cultivation",
+        "starfruit harvest"
+      ],
+      "condition": [
+        "unripe green starfruit",
+        "overripe brown starfruit",
+        "starfruit cross section star",
+        "starfruit sliced"
+      ]
+    },
+    "flickr_keywords": [
+      "starfruit",
+      "star fruit",
+      "carambola",
+      "杨桃",
+      "スターフルーツ",
+      "카람볼라",
+      "tropical fruit",
+      "Averrhoa carambola"
+    ],
+    "gbif_taxon_name": "Averrhoa carambola",
+    "inat_taxon_name": "Averrhoa carambola",
+    "scientific_name": "Averrhoa carambola"
+  },
+  "fig": {
+    "display_name": "无花果",
+    "output_subdir": "fig",
+    "search_keywords": {
+      "multilingual": [
+        "fig",
+        "figs",
+        "无花果",
+        "イチジク",
+        "무화과",
+        "figue",
+        "Feige",
+        "higo",
+        "Ficus carica",
+        "common fig",
+        "fresh fig"
+      ],
+      "cultivation": [
+        "fig tree orchard",
+        "fig garden cultivation",
+        "fig greenhouse farming",
+        "fig harvest picking"
+      ],
+      "condition": [
+        "unripe green fig",
+        "overripe split fig",
+        "fig cross section inside",
+        "dried fig"
+      ]
+    },
+    "flickr_keywords": [
+      "fig",
+      "figs",
+      "无花果",
+      "イチジク",
+      "무화과",
+      "fig tree",
+      "fresh fig",
+      "Ficus carica",
+      "fig fruit"
+    ],
+    "gbif_taxon_name": "Ficus carica",
+    "inat_taxon_name": "Ficus carica",
+    "scientific_name": "Ficus carica"
+  },
+  "malus_asiatica": {
+    "display_name": "沙果（花红）",
+    "output_subdir": "malus_asiatica",
+    "scientific_name": "Malus asiatica",
+    "search_keywords": {
+      "multilingual": [
+        "Chinese crabapple",
+        "沙果",
+        "花红",
+        "Chinese crab apple",
+        "Malus asiatica",
+        "Chinese crabapple fruit",
+        "Malus asiatica fruit",
+        "沙果 果实",
+        "花红 果实"
+      ],
+      "cultivation": [
+        "Chinese crabapple ripe fruit on tree",
+        "Chinese crabapple orchard harvest fruit",
+        "Malus asiatica fruit on tree",
+        "Chinese crabapple fruit picking"
+      ],
+      "condition": [
+        "ripe Chinese crabapple whole fruit close up",
+        "unripe Chinese crabapple fruit on plant",
+        "Chinese crabapple sliced fruit cross section",
+        "Chinese crabapple fruit skin flesh seeds",
+        "Chinese crabapple fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "Chinese crabapple",
+      "Malus asiatica",
+      "沙果",
+      "花红",
+      "Chinese crab apple",
+      "Chinese crabapple fruit",
+      "Chinese crabapple fruit on tree",
+      "Chinese crabapple sliced fruit",
+      "Chinese crabapple harvest"
+    ],
+    "gbif_taxon_name": "Malus asiatica",
+    "inat_taxon_name": "Malus asiatica"
+  },
+  "malus_prunifolia": {
+    "display_name": "海棠果",
+    "output_subdir": "malus_prunifolia",
+    "scientific_name": "Malus prunifolia",
+    "search_keywords": {
+      "multilingual": [
+        "plumleaf crabapple",
+        "海棠果",
+        "Chinese crabapple fruit",
+        "Malus prunifolia",
+        "plumleaf crabapple fruit",
+        "Malus prunifolia fruit",
+        "海棠果 果实"
+      ],
+      "cultivation": [
+        "plumleaf crabapple ripe fruit on tree",
+        "plumleaf crabapple orchard harvest fruit",
+        "Malus prunifolia fruit on tree",
+        "plumleaf crabapple fruit picking"
+      ],
+      "condition": [
+        "ripe plumleaf crabapple whole fruit close up",
+        "unripe plumleaf crabapple fruit on plant",
+        "plumleaf crabapple sliced fruit cross section",
+        "plumleaf crabapple fruit skin flesh seeds",
+        "plumleaf crabapple fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "plumleaf crabapple",
+      "Malus prunifolia",
+      "海棠果",
+      "Chinese crabapple fruit",
+      "plumleaf crabapple fruit",
+      "plumleaf crabapple fruit on tree",
+      "plumleaf crabapple sliced fruit",
+      "plumleaf crabapple harvest"
+    ],
+    "gbif_taxon_name": "Malus prunifolia",
+    "inat_taxon_name": "Malus prunifolia"
+  },
+  "pear_bretschneideri": {
+    "display_name": "白梨（中国梨）",
+    "output_subdir": "pear_bretschneideri",
+    "scientific_name": "Pyrus bretschneideri",
+    "search_keywords": {
+      "multilingual": [
+        "Chinese white pear",
+        "白梨",
+        "中国梨",
+        "Ya pear",
+        "Pyrus bretschneideri",
+        "Chinese white pear fruit",
+        "Pyrus bretschneideri fruit",
+        "白梨 果实",
+        "中国梨 果实"
+      ],
+      "cultivation": [
+        "Chinese white pear ripe fruit on tree",
+        "Chinese white pear orchard harvest fruit",
+        "Pyrus bretschneideri fruit on tree",
+        "Chinese white pear fruit picking"
+      ],
+      "condition": [
+        "ripe Chinese white pear whole fruit close up",
+        "unripe Chinese white pear fruit on plant",
+        "Chinese white pear sliced fruit cross section",
+        "Chinese white pear fruit skin flesh seeds",
+        "Chinese white pear fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "Chinese white pear",
+      "Pyrus bretschneideri",
+      "白梨",
+      "中国梨",
+      "Ya pear",
+      "Chinese white pear fruit",
+      "Chinese white pear fruit on tree",
+      "Chinese white pear sliced fruit",
+      "Chinese white pear harvest"
+    ],
+    "gbif_taxon_name": "Pyrus bretschneideri",
+    "inat_taxon_name": "Pyrus bretschneideri"
+  },
+  "pear_pyrifolia": {
+    "display_name": "沙梨",
+    "output_subdir": "pear_pyrifolia",
+    "scientific_name": "Pyrus pyrifolia",
+    "search_keywords": {
+      "multilingual": [
+        "Asian pear",
+        "沙梨",
+        "日本梨",
+        "nashi pear",
+        "Pyrus pyrifolia",
+        "Asian pear fruit",
+        "Pyrus pyrifolia fruit",
+        "沙梨 果实",
+        "日本梨 果实"
+      ],
+      "cultivation": [
+        "Asian pear ripe fruit on tree",
+        "Asian pear orchard harvest fruit",
+        "Pyrus pyrifolia fruit on tree",
+        "Asian pear fruit picking"
+      ],
+      "condition": [
+        "ripe Asian pear whole fruit close up",
+        "unripe Asian pear fruit on plant",
+        "Asian pear sliced fruit cross section",
+        "Asian pear fruit skin flesh seeds",
+        "Asian pear fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "Asian pear",
+      "Pyrus pyrifolia",
+      "沙梨",
+      "日本梨",
+      "nashi pear",
+      "Asian pear fruit",
+      "Asian pear fruit on tree",
+      "Asian pear sliced fruit",
+      "Asian pear harvest"
+    ],
+    "gbif_taxon_name": "Pyrus pyrifolia",
+    "inat_taxon_name": "Pyrus pyrifolia"
+  },
+  "pear_ussuriensis": {
+    "display_name": "秋子梨",
+    "output_subdir": "pear_ussuriensis",
+    "scientific_name": "Pyrus ussuriensis",
+    "search_keywords": {
+      "multilingual": [
+        "Ussurian pear",
+        "秋子梨",
+        "山梨果",
+        "Pyrus ussuriensis",
+        "Ussurian pear fruit",
+        "Pyrus ussuriensis fruit",
+        "秋子梨 果实",
+        "山梨果 果实"
+      ],
+      "cultivation": [
+        "Ussurian pear ripe fruit on tree",
+        "Ussurian pear orchard harvest fruit",
+        "Pyrus ussuriensis fruit on tree",
+        "Ussurian pear fruit picking"
+      ],
+      "condition": [
+        "ripe Ussurian pear whole fruit close up",
+        "unripe Ussurian pear fruit on plant",
+        "Ussurian pear sliced fruit cross section",
+        "Ussurian pear fruit skin flesh seeds",
+        "Ussurian pear fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "Ussurian pear",
+      "Pyrus ussuriensis",
+      "秋子梨",
+      "山梨果",
+      "Ussurian pear fruit",
+      "Ussurian pear fruit on tree",
+      "Ussurian pear sliced fruit",
+      "Ussurian pear harvest"
+    ],
+    "gbif_taxon_name": "Pyrus ussuriensis",
+    "inat_taxon_name": "Pyrus ussuriensis"
+  },
+  "pear_communis": {
+    "display_name": "西洋梨（啤梨）",
+    "output_subdir": "pear_communis",
+    "scientific_name": "Pyrus communis",
+    "search_keywords": {
+      "multilingual": [
+        "European pear",
+        "西洋梨",
+        "啤梨",
+        "common pear",
+        "Pyrus communis",
+        "European pear fruit",
+        "Pyrus communis fruit",
+        "西洋梨 果实",
+        "啤梨 果实"
+      ],
+      "cultivation": [
+        "European pear ripe fruit on tree",
+        "European pear orchard harvest fruit",
+        "Pyrus communis fruit on tree",
+        "European pear fruit picking"
+      ],
+      "condition": [
+        "ripe European pear whole fruit close up",
+        "unripe European pear fruit on plant",
+        "European pear sliced fruit cross section",
+        "European pear fruit skin flesh seeds",
+        "European pear fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "European pear",
+      "Pyrus communis",
+      "西洋梨",
+      "啤梨",
+      "common pear",
+      "European pear fruit",
+      "European pear fruit on tree",
+      "European pear sliced fruit",
+      "European pear harvest"
+    ],
+    "gbif_taxon_name": "Pyrus communis",
+    "inat_taxon_name": "Pyrus communis"
+  },
+  "hawthorn": {
+    "display_name": "山楂",
+    "output_subdir": "hawthorn",
+    "scientific_name": "Crataegus pinnatifida",
+    "search_keywords": {
+      "multilingual": [
+        "Chinese hawthorn",
+        "山楂果",
+        "山里红",
+        "Crataegus pinnatifida",
+        "Chinese hawthorn fruit",
+        "Crataegus pinnatifida fruit",
+        "山楂果 果实",
+        "山里红 果实"
+      ],
+      "cultivation": [
+        "Chinese hawthorn ripe fruit on tree",
+        "Chinese hawthorn orchard harvest fruit",
+        "Crataegus pinnatifida fruit on tree",
+        "Chinese hawthorn fruit picking"
+      ],
+      "condition": [
+        "ripe Chinese hawthorn whole fruit close up",
+        "unripe Chinese hawthorn fruit on plant",
+        "Chinese hawthorn sliced fruit cross section",
+        "Chinese hawthorn fruit skin flesh seeds",
+        "Chinese hawthorn fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "Chinese hawthorn",
+      "Crataegus pinnatifida",
+      "山楂果",
+      "山里红",
+      "Chinese hawthorn fruit",
+      "Chinese hawthorn fruit on tree",
+      "Chinese hawthorn sliced fruit",
+      "Chinese hawthorn harvest"
+    ],
+    "gbif_taxon_name": "Crataegus pinnatifida",
+    "inat_taxon_name": "Crataegus pinnatifida"
+  },
+  "quince": {
+    "display_name": "榅桲",
+    "output_subdir": "quince",
+    "scientific_name": "Cydonia oblonga",
+    "search_keywords": {
+      "multilingual": [
+        "quince fruit",
+        "榅桲",
+        "木梨",
+        "Cydonia oblonga",
+        "Cydonia oblonga fruit",
+        "榅桲 果实",
+        "木梨 果实"
+      ],
+      "cultivation": [
+        "quince ripe fruit on tree",
+        "quince orchard harvest fruit",
+        "Cydonia oblonga fruit on tree",
+        "quince fruit picking"
+      ],
+      "condition": [
+        "ripe quince whole fruit close up",
+        "unripe quince fruit on plant",
+        "quince sliced fruit cross section",
+        "quince fruit skin flesh seeds",
+        "quince fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "quince fruit",
+      "Cydonia oblonga",
+      "榅桲",
+      "木梨",
+      "quince fruit on tree",
+      "quince sliced fruit",
+      "quince harvest"
+    ],
+    "gbif_taxon_name": "Cydonia oblonga",
+    "inat_taxon_name": "Cydonia oblonga"
+  },
+  "yellow_peach": {
+    "display_name": "黄桃",
+    "output_subdir": "yellow_peach",
+    "scientific_name": "Prunus persica",
+    "search_keywords": {
+      "multilingual": [
+        "yellow peach",
+        "黄桃果",
+        "yellow flesh peach",
+        "Prunus persica",
+        "yellow peach fruit",
+        "Prunus persica fruit",
+        "黄桃果 果实"
+      ],
+      "cultivation": [
+        "yellow peach ripe fruit on tree",
+        "yellow peach orchard harvest fruit",
+        "Prunus persica fruit on tree",
+        "yellow peach fruit picking"
+      ],
+      "condition": [
+        "ripe yellow peach whole fruit close up",
+        "unripe yellow peach fruit on plant",
+        "yellow peach sliced fruit cross section",
+        "yellow peach fruit skin flesh seeds",
+        "yellow peach fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "yellow peach",
+      "Prunus persica",
+      "黄桃果",
+      "yellow flesh peach",
+      "yellow peach fruit",
+      "yellow peach fruit on tree",
+      "yellow peach sliced fruit",
+      "yellow peach harvest"
+    ],
+    "gbif_taxon_name": "Prunus persica",
+    "inat_taxon_name": "Prunus persica"
+  },
+  "nectarine": {
+    "display_name": "油桃",
+    "output_subdir": "nectarine",
+    "scientific_name": "Prunus persica var. nucipersica",
+    "search_keywords": {
+      "multilingual": [
+        "nectarine",
+        "油桃",
+        "smooth skin peach",
+        "Prunus persica var. nucipersica",
+        "nectarine fruit",
+        "Prunus persica var. nucipersica fruit",
+        "油桃 果实"
+      ],
+      "cultivation": [
+        "nectarine ripe fruit on tree",
+        "nectarine orchard harvest fruit",
+        "Prunus persica var. nucipersica fruit on tree",
+        "nectarine fruit picking"
+      ],
+      "condition": [
+        "ripe nectarine whole fruit close up",
+        "unripe nectarine fruit on plant",
+        "nectarine sliced fruit cross section",
+        "nectarine fruit skin flesh seeds",
+        "nectarine fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "nectarine",
+      "Prunus persica var. nucipersica",
+      "油桃",
+      "smooth skin peach",
+      "nectarine fruit",
+      "nectarine fruit on tree",
+      "nectarine sliced fruit",
+      "nectarine harvest"
+    ],
+    "gbif_taxon_name": "Prunus persica",
+    "inat_taxon_name": "Prunus persica"
+  },
+  "flat_peach": {
+    "display_name": "蟠桃",
+    "output_subdir": "flat_peach",
+    "scientific_name": "Prunus persica f. compressa",
+    "search_keywords": {
+      "multilingual": [
+        "flat peach",
+        "蟠桃",
+        "donut peach",
+        "Prunus persica f. compressa",
+        "flat peach fruit",
+        "Prunus persica f. compressa fruit",
+        "蟠桃 果实"
+      ],
+      "cultivation": [
+        "flat peach ripe fruit on tree",
+        "flat peach orchard harvest fruit",
+        "Prunus persica f. compressa fruit on tree",
+        "flat peach fruit picking"
+      ],
+      "condition": [
+        "ripe flat peach whole fruit close up",
+        "unripe flat peach fruit on plant",
+        "flat peach sliced fruit cross section",
+        "flat peach fruit skin flesh seeds",
+        "flat peach fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "flat peach",
+      "Prunus persica f. compressa",
+      "蟠桃",
+      "donut peach",
+      "flat peach fruit",
+      "flat peach fruit on tree",
+      "flat peach sliced fruit",
+      "flat peach harvest"
+    ],
+    "gbif_taxon_name": "Prunus persica",
+    "inat_taxon_name": "Prunus persica"
+  },
+  "european_plum": {
+    "display_name": "欧洲李（西梅）",
+    "output_subdir": "european_plum",
+    "scientific_name": "Prunus domestica",
+    "search_keywords": {
+      "multilingual": [
+        "European plum",
+        "西梅",
+        "欧洲李",
+        "prune plum",
+        "Prunus domestica",
+        "European plum fruit",
+        "Prunus domestica fruit",
+        "西梅 果实",
+        "欧洲李 果实"
+      ],
+      "cultivation": [
+        "European plum ripe fruit on tree",
+        "European plum orchard harvest fruit",
+        "Prunus domestica fruit on tree",
+        "European plum fruit picking"
+      ],
+      "condition": [
+        "ripe European plum whole fruit close up",
+        "unripe European plum fruit on plant",
+        "European plum sliced fruit cross section",
+        "European plum fruit skin flesh seeds",
+        "European plum fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "European plum",
+      "Prunus domestica",
+      "西梅",
+      "欧洲李",
+      "prune plum",
+      "European plum fruit",
+      "European plum fruit on tree",
+      "European plum sliced fruit",
+      "European plum harvest"
+    ],
+    "gbif_taxon_name": "Prunus domestica",
+    "inat_taxon_name": "Prunus domestica"
+  },
+  "apricot": {
+    "display_name": "杏",
+    "output_subdir": "apricot",
+    "scientific_name": "Prunus armeniaca",
+    "search_keywords": {
+      "multilingual": [
+        "apricot",
+        "杏子",
+        "杏果",
+        "Prunus armeniaca",
+        "apricot fruit",
+        "Prunus armeniaca fruit",
+        "杏子 果实",
+        "杏果 果实"
+      ],
+      "cultivation": [
+        "apricot ripe fruit on tree",
+        "apricot orchard harvest fruit",
+        "Prunus armeniaca fruit on tree",
+        "apricot fruit picking"
+      ],
+      "condition": [
+        "ripe apricot whole fruit close up",
+        "unripe apricot fruit on plant",
+        "apricot sliced fruit cross section",
+        "apricot fruit skin flesh seeds",
+        "apricot fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "apricot",
+      "Prunus armeniaca",
+      "杏子",
+      "杏果",
+      "apricot fruit",
+      "apricot fruit on tree",
+      "apricot sliced fruit",
+      "apricot harvest"
+    ],
+    "gbif_taxon_name": "Prunus armeniaca",
+    "inat_taxon_name": "Prunus armeniaca"
+  },
+  "chinese_cherry": {
+    "display_name": "中国樱桃",
+    "output_subdir": "chinese_cherry",
+    "scientific_name": "Prunus pseudocerasus",
+    "search_keywords": {
+      "multilingual": [
+        "Chinese cherry",
+        "中国樱桃",
+        "樱桃果",
+        "Prunus pseudocerasus",
+        "Chinese cherry fruit",
+        "Prunus pseudocerasus fruit",
+        "中国樱桃 果实",
+        "樱桃果 果实"
+      ],
+      "cultivation": [
+        "Chinese cherry ripe fruit on tree",
+        "Chinese cherry orchard harvest fruit",
+        "Prunus pseudocerasus fruit on tree",
+        "Chinese cherry fruit picking"
+      ],
+      "condition": [
+        "ripe Chinese cherry whole fruit close up",
+        "unripe Chinese cherry fruit on plant",
+        "Chinese cherry sliced fruit cross section",
+        "Chinese cherry fruit skin flesh seeds",
+        "Chinese cherry fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "Chinese cherry",
+      "Prunus pseudocerasus",
+      "中国樱桃",
+      "樱桃果",
+      "Chinese cherry fruit",
+      "Chinese cherry fruit on tree",
+      "Chinese cherry sliced fruit",
+      "Chinese cherry harvest"
+    ],
+    "gbif_taxon_name": "Prunus pseudocerasus",
+    "inat_taxon_name": "Prunus pseudocerasus"
+  },
+  "sour_cherry": {
+    "display_name": "酸樱桃",
+    "output_subdir": "sour_cherry",
+    "scientific_name": "Prunus cerasus",
+    "search_keywords": {
+      "multilingual": [
+        "sour cherry",
+        "酸樱桃",
+        "tart cherry",
+        "morello cherry",
+        "Prunus cerasus",
+        "sour cherry fruit",
+        "Prunus cerasus fruit",
+        "酸樱桃 果实"
+      ],
+      "cultivation": [
+        "sour cherry ripe fruit on tree",
+        "sour cherry orchard harvest fruit",
+        "Prunus cerasus fruit on tree",
+        "sour cherry fruit picking"
+      ],
+      "condition": [
+        "ripe sour cherry whole fruit close up",
+        "unripe sour cherry fruit on plant",
+        "sour cherry sliced fruit cross section",
+        "sour cherry fruit skin flesh seeds",
+        "sour cherry fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "sour cherry",
+      "Prunus cerasus",
+      "酸樱桃",
+      "tart cherry",
+      "morello cherry",
+      "sour cherry fruit",
+      "sour cherry fruit on tree",
+      "sour cherry sliced fruit",
+      "sour cherry harvest"
+    ],
+    "gbif_taxon_name": "Prunus cerasus",
+    "inat_taxon_name": "Prunus cerasus"
+  },
+  "mume": {
+    "display_name": "青梅（梅子）",
+    "output_subdir": "mume",
+    "scientific_name": "Prunus mume",
+    "search_keywords": {
+      "multilingual": [
+        "Japanese apricot fruit",
+        "青梅",
+        "梅子",
+        "ume fruit",
+        "Prunus mume",
+        "Prunus mume fruit",
+        "青梅 果实",
+        "梅子 果实"
+      ],
+      "cultivation": [
+        "Japanese apricot ripe fruit on tree",
+        "Japanese apricot orchard harvest fruit",
+        "Prunus mume fruit on tree",
+        "Japanese apricot fruit picking"
+      ],
+      "condition": [
+        "ripe Japanese apricot whole fruit close up",
+        "unripe Japanese apricot fruit on plant",
+        "Japanese apricot sliced fruit cross section",
+        "Japanese apricot fruit skin flesh seeds",
+        "Japanese apricot fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "Japanese apricot fruit",
+      "Prunus mume",
+      "青梅",
+      "梅子",
+      "ume fruit",
+      "Japanese apricot fruit on tree",
+      "Japanese apricot sliced fruit",
+      "Japanese apricot harvest"
+    ],
+    "gbif_taxon_name": "Prunus mume",
+    "inat_taxon_name": "Prunus mume"
+  },
+  "jujube": {
+    "display_name": "红枣",
+    "output_subdir": "jujube",
+    "scientific_name": "Ziziphus jujuba",
+    "search_keywords": {
+      "multilingual": [
+        "Chinese jujube fruit",
+        "红枣",
+        "鲜枣",
+        "Chinese date fruit",
+        "Ziziphus jujuba",
+        "Ziziphus jujuba fruit",
+        "红枣 果实",
+        "鲜枣 果实"
+      ],
+      "cultivation": [
+        "Chinese jujube ripe fruit on tree",
+        "Chinese jujube orchard harvest fruit",
+        "Ziziphus jujuba fruit on tree",
+        "Chinese jujube fruit picking"
+      ],
+      "condition": [
+        "ripe Chinese jujube whole fruit close up",
+        "unripe Chinese jujube fruit on plant",
+        "Chinese jujube sliced fruit cross section",
+        "Chinese jujube fruit skin flesh seeds",
+        "Chinese jujube fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "Chinese jujube fruit",
+      "Ziziphus jujuba",
+      "红枣",
+      "鲜枣",
+      "Chinese date fruit",
+      "Chinese jujube fruit on tree",
+      "Chinese jujube sliced fruit",
+      "Chinese jujube harvest"
+    ],
+    "gbif_taxon_name": "Ziziphus jujuba",
+    "inat_taxon_name": "Ziziphus jujuba"
+  },
+  "sour_jujube": {
+    "display_name": "酸枣",
+    "output_subdir": "sour_jujube",
+    "scientific_name": "Ziziphus spinosa",
+    "search_keywords": {
+      "multilingual": [
+        "sour jujube fruit",
+        "酸枣",
+        "wild jujube fruit",
+        "Ziziphus spinosa",
+        "Ziziphus spinosa fruit",
+        "酸枣 果实"
+      ],
+      "cultivation": [
+        "sour jujube ripe fruit on tree",
+        "sour jujube orchard harvest fruit",
+        "Ziziphus spinosa fruit on tree",
+        "sour jujube fruit picking"
+      ],
+      "condition": [
+        "ripe sour jujube whole fruit close up",
+        "unripe sour jujube fruit on plant",
+        "sour jujube sliced fruit cross section",
+        "sour jujube fruit skin flesh seeds",
+        "sour jujube fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "sour jujube fruit",
+      "Ziziphus spinosa",
+      "酸枣",
+      "wild jujube fruit",
+      "sour jujube fruit on tree",
+      "sour jujube sliced fruit",
+      "sour jujube harvest"
+    ],
+    "gbif_taxon_name": "Ziziphus spinosa",
+    "inat_taxon_name": "Ziziphus spinosa"
+  },
+  "date_palm": {
+    "display_name": "椰枣（海枣）",
+    "output_subdir": "date_palm",
+    "scientific_name": "Phoenix dactylifera",
+    "search_keywords": {
+      "multilingual": [
+        "date palm fruit",
+        "椰枣",
+        "海枣",
+        "fresh dates fruit",
+        "Phoenix dactylifera",
+        "Phoenix dactylifera fruit",
+        "椰枣 果实",
+        "海枣 果实"
+      ],
+      "cultivation": [
+        "date palm ripe fruit on tree",
+        "date palm orchard harvest fruit",
+        "Phoenix dactylifera fruit on tree",
+        "date palm fruit picking"
+      ],
+      "condition": [
+        "ripe date palm whole fruit close up",
+        "unripe date palm fruit on plant",
+        "date palm sliced fruit cross section",
+        "date palm fruit skin flesh seeds",
+        "date palm fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "date palm fruit",
+      "Phoenix dactylifera",
+      "椰枣",
+      "海枣",
+      "fresh dates fruit",
+      "date palm fruit on tree",
+      "date palm sliced fruit",
+      "date palm harvest"
+    ],
+    "gbif_taxon_name": "Phoenix dactylifera",
+    "inat_taxon_name": "Phoenix dactylifera"
+  },
+  "chinese_olive": {
+    "display_name": "橄榄（青果）",
+    "output_subdir": "chinese_olive",
+    "scientific_name": "Canarium album",
+    "search_keywords": {
+      "multilingual": [
+        "Chinese olive fruit",
+        "橄榄",
+        "青果",
+        "Canarium fruit",
+        "Canarium album",
+        "Canarium album fruit",
+        "橄榄 果实",
+        "青果 果实"
+      ],
+      "cultivation": [
+        "Chinese olive ripe fruit on tree",
+        "Chinese olive orchard harvest fruit",
+        "Canarium album fruit on tree",
+        "Chinese olive fruit picking"
+      ],
+      "condition": [
+        "ripe Chinese olive whole fruit close up",
+        "unripe Chinese olive fruit on plant",
+        "Chinese olive sliced fruit cross section",
+        "Chinese olive fruit skin flesh seeds",
+        "Chinese olive fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "Chinese olive fruit",
+      "Canarium album",
+      "橄榄",
+      "青果",
+      "Canarium fruit",
+      "Chinese olive fruit on tree",
+      "Chinese olive sliced fruit",
+      "Chinese olive harvest"
+    ],
+    "gbif_taxon_name": "Canarium album",
+    "inat_taxon_name": "Canarium album"
+  },
+  "olive": {
+    "display_name": "油橄榄",
+    "output_subdir": "olive",
+    "scientific_name": "Olea europaea",
+    "search_keywords": {
+      "multilingual": [
+        "olive fruit",
+        "油橄榄",
+        "阿贝金纳橄榄",
+        "Arbequina olive",
+        "Olea europaea",
+        "Olea europaea fruit",
+        "油橄榄 果实",
+        "阿贝金纳橄榄 果实"
+      ],
+      "cultivation": [
+        "olive ripe fruit on tree",
+        "olive orchard harvest fruit",
+        "Olea europaea fruit on tree",
+        "olive fruit picking"
+      ],
+      "condition": [
+        "ripe olive whole fruit close up",
+        "unripe olive fruit on plant",
+        "olive sliced fruit cross section",
+        "olive fruit skin flesh seeds",
+        "olive fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "olive fruit",
+      "Olea europaea",
+      "油橄榄",
+      "阿贝金纳橄榄",
+      "Arbequina olive",
+      "olive fruit on tree",
+      "olive sliced fruit",
+      "olive harvest"
+    ],
+    "gbif_taxon_name": "Olea europaea",
+    "inat_taxon_name": "Olea europaea"
+  },
+  "strawberry": {
+    "display_name": "草莓",
+    "output_subdir": "strawberry",
+    "scientific_name": "Fragaria × ananassa",
+    "search_keywords": {
+      "multilingual": [
+        "garden strawberry",
+        "草莓",
+        "strawberry fruit",
+        "Fragaria × ananassa",
+        "garden strawberry fruit",
+        "Fragaria × ananassa fruit",
+        "草莓 果实"
+      ],
+      "cultivation": [
+        "garden strawberry ripe fruit on plant",
+        "garden strawberry orchard harvest fruit",
+        "Fragaria × ananassa fruit on plant",
+        "garden strawberry fruit picking"
+      ],
+      "condition": [
+        "ripe garden strawberry whole fruit close up",
+        "unripe garden strawberry fruit on plant",
+        "garden strawberry sliced fruit cross section",
+        "garden strawberry fruit skin flesh seeds",
+        "garden strawberry fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "garden strawberry",
+      "Fragaria × ananassa",
+      "草莓",
+      "strawberry fruit",
+      "garden strawberry fruit",
+      "garden strawberry fruit on plant",
+      "garden strawberry sliced fruit",
+      "garden strawberry harvest"
+    ],
+    "gbif_taxon_name": "Fragaria × ananassa",
+    "inat_taxon_name": "Fragaria × ananassa"
+  },
+  "lowbush_blueberry": {
+    "display_name": "矮丛蓝莓",
+    "output_subdir": "lowbush_blueberry",
+    "scientific_name": "Vaccinium angustifolium",
+    "search_keywords": {
+      "multilingual": [
+        "lowbush blueberry",
+        "矮丛蓝莓",
+        "wild lowbush blueberry",
+        "Vaccinium angustifolium",
+        "lowbush blueberry fruit",
+        "Vaccinium angustifolium fruit",
+        "矮丛蓝莓 果实"
+      ],
+      "cultivation": [
+        "lowbush blueberry ripe fruit on bush",
+        "lowbush blueberry orchard harvest fruit",
+        "Vaccinium angustifolium fruit on bush",
+        "lowbush blueberry fruit picking"
+      ],
+      "condition": [
+        "ripe lowbush blueberry whole fruit close up",
+        "unripe lowbush blueberry fruit on plant",
+        "lowbush blueberry sliced fruit cross section",
+        "lowbush blueberry fruit skin flesh seeds",
+        "lowbush blueberry fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "lowbush blueberry",
+      "Vaccinium angustifolium",
+      "矮丛蓝莓",
+      "wild lowbush blueberry",
+      "lowbush blueberry fruit",
+      "lowbush blueberry fruit on bush",
+      "lowbush blueberry sliced fruit",
+      "lowbush blueberry harvest"
+    ],
+    "gbif_taxon_name": "Vaccinium angustifolium",
+    "inat_taxon_name": "Vaccinium angustifolium"
+  },
+  "cranberry": {
+    "display_name": "蔓越莓（大果越橘）",
+    "output_subdir": "cranberry",
+    "scientific_name": "Vaccinium macrocarpon",
+    "search_keywords": {
+      "multilingual": [
+        "American cranberry",
+        "蔓越莓",
+        "大果越橘",
+        "large cranberry",
+        "Vaccinium macrocarpon",
+        "American cranberry fruit",
+        "Vaccinium macrocarpon fruit",
+        "蔓越莓 果实",
+        "大果越橘 果实"
+      ],
+      "cultivation": [
+        "American cranberry ripe fruit on vine",
+        "American cranberry orchard harvest fruit",
+        "Vaccinium macrocarpon fruit on vine",
+        "American cranberry fruit picking"
+      ],
+      "condition": [
+        "ripe American cranberry whole fruit close up",
+        "unripe American cranberry fruit on plant",
+        "American cranberry sliced fruit cross section",
+        "American cranberry fruit skin flesh seeds",
+        "American cranberry fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "American cranberry",
+      "Vaccinium macrocarpon",
+      "蔓越莓",
+      "大果越橘",
+      "large cranberry",
+      "American cranberry fruit",
+      "American cranberry fruit on vine",
+      "American cranberry sliced fruit",
+      "American cranberry harvest"
+    ],
+    "gbif_taxon_name": "Vaccinium macrocarpon",
+    "inat_taxon_name": "Vaccinium macrocarpon"
+  },
+  "bog_bilberry": {
+    "display_name": "笃斯越橘",
+    "output_subdir": "bog_bilberry",
+    "scientific_name": "Vaccinium uliginosum",
+    "search_keywords": {
+      "multilingual": [
+        "bog bilberry",
+        "笃斯越橘",
+        "bog blueberry",
+        "Vaccinium uliginosum",
+        "bog bilberry fruit",
+        "Vaccinium uliginosum fruit",
+        "笃斯越橘 果实"
+      ],
+      "cultivation": [
+        "bog bilberry ripe fruit on bush",
+        "bog bilberry orchard harvest fruit",
+        "Vaccinium uliginosum fruit on bush",
+        "bog bilberry fruit picking"
+      ],
+      "condition": [
+        "ripe bog bilberry whole fruit close up",
+        "unripe bog bilberry fruit on plant",
+        "bog bilberry sliced fruit cross section",
+        "bog bilberry fruit skin flesh seeds",
+        "bog bilberry fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "bog bilberry",
+      "Vaccinium uliginosum",
+      "笃斯越橘",
+      "bog blueberry",
+      "bog bilberry fruit",
+      "bog bilberry fruit on bush",
+      "bog bilberry sliced fruit",
+      "bog bilberry harvest"
+    ],
+    "gbif_taxon_name": "Vaccinium uliginosum",
+    "inat_taxon_name": "Vaccinium uliginosum"
+  },
+  "raspberry": {
+    "display_name": "覆盆子（树莓）",
+    "output_subdir": "raspberry",
+    "scientific_name": "Rubus idaeus",
+    "search_keywords": {
+      "multilingual": [
+        "red raspberry",
+        "覆盆子",
+        "树莓",
+        "European raspberry",
+        "Rubus idaeus",
+        "red raspberry fruit",
+        "Rubus idaeus fruit",
+        "覆盆子 果实",
+        "树莓 果实"
+      ],
+      "cultivation": [
+        "red raspberry ripe fruit on bush",
+        "red raspberry orchard harvest fruit",
+        "Rubus idaeus fruit on bush",
+        "red raspberry fruit picking"
+      ],
+      "condition": [
+        "ripe red raspberry whole fruit close up",
+        "unripe red raspberry fruit on plant",
+        "red raspberry sliced fruit cross section",
+        "red raspberry fruit skin flesh seeds",
+        "red raspberry fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "red raspberry",
+      "Rubus idaeus",
+      "覆盆子",
+      "树莓",
+      "European raspberry",
+      "red raspberry fruit",
+      "red raspberry fruit on bush",
+      "red raspberry sliced fruit",
+      "red raspberry harvest"
+    ],
+    "gbif_taxon_name": "Rubus idaeus",
+    "inat_taxon_name": "Rubus idaeus"
+  },
+  "blackberry": {
+    "display_name": "黑莓",
+    "output_subdir": "blackberry",
+    "scientific_name": "Rubus fruticosus",
+    "search_keywords": {
+      "multilingual": [
+        "blackberry fruit",
+        "黑莓",
+        "bramble berries",
+        "Rubus fruticosus",
+        "Rubus fruticosus fruit",
+        "黑莓 果实"
+      ],
+      "cultivation": [
+        "blackberry ripe fruit on bush",
+        "blackberry orchard harvest fruit",
+        "Rubus fruticosus fruit on bush",
+        "blackberry fruit picking"
+      ],
+      "condition": [
+        "ripe blackberry whole fruit close up",
+        "unripe blackberry fruit on plant",
+        "blackberry sliced fruit cross section",
+        "blackberry fruit skin flesh seeds",
+        "blackberry fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "blackberry fruit",
+      "Rubus fruticosus",
+      "黑莓",
+      "bramble berries",
+      "blackberry fruit on bush",
+      "blackberry sliced fruit",
+      "blackberry harvest"
+    ],
+    "gbif_taxon_name": "Rubus fruticosus",
+    "inat_taxon_name": "Rubus fruticosus"
+  },
+  "gooseberry": {
+    "display_name": "鹅莓（醋栗）",
+    "output_subdir": "gooseberry",
+    "scientific_name": "Ribes uva-crispa",
+    "search_keywords": {
+      "multilingual": [
+        "gooseberry fruit",
+        "鹅莓",
+        "醋栗",
+        "European gooseberry",
+        "Ribes uva-crispa",
+        "Ribes uva-crispa fruit",
+        "鹅莓 果实",
+        "醋栗 果实"
+      ],
+      "cultivation": [
+        "gooseberry ripe fruit on bush",
+        "gooseberry orchard harvest fruit",
+        "Ribes uva-crispa fruit on bush",
+        "gooseberry fruit picking"
+      ],
+      "condition": [
+        "ripe gooseberry whole fruit close up",
+        "unripe gooseberry fruit on plant",
+        "gooseberry sliced fruit cross section",
+        "gooseberry fruit skin flesh seeds",
+        "gooseberry fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "gooseberry fruit",
+      "Ribes uva-crispa",
+      "鹅莓",
+      "醋栗",
+      "European gooseberry",
+      "gooseberry fruit on bush",
+      "gooseberry sliced fruit",
+      "gooseberry harvest"
+    ],
+    "gbif_taxon_name": "Ribes uva-crispa",
+    "inat_taxon_name": "Ribes uva-crispa"
+  },
+  "blackcurrant": {
+    "display_name": "黑加仑（黑醋栗）",
+    "output_subdir": "blackcurrant",
+    "scientific_name": "Ribes nigrum",
+    "search_keywords": {
+      "multilingual": [
+        "blackcurrant fruit",
+        "黑加仑",
+        "黑醋栗",
+        "black currant",
+        "Ribes nigrum",
+        "Ribes nigrum fruit",
+        "黑加仑 果实",
+        "黑醋栗 果实"
+      ],
+      "cultivation": [
+        "blackcurrant ripe fruit on bush",
+        "blackcurrant orchard harvest fruit",
+        "Ribes nigrum fruit on bush",
+        "blackcurrant fruit picking"
+      ],
+      "condition": [
+        "ripe blackcurrant whole fruit close up",
+        "unripe blackcurrant fruit on plant",
+        "blackcurrant sliced fruit cross section",
+        "blackcurrant fruit skin flesh seeds",
+        "blackcurrant fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "blackcurrant fruit",
+      "Ribes nigrum",
+      "黑加仑",
+      "黑醋栗",
+      "black currant",
+      "blackcurrant fruit on bush",
+      "blackcurrant sliced fruit",
+      "blackcurrant harvest"
+    ],
+    "gbif_taxon_name": "Ribes nigrum",
+    "inat_taxon_name": "Ribes nigrum"
+  },
+  "redcurrant": {
+    "display_name": "红加仑（红醋栗）",
+    "output_subdir": "redcurrant",
+    "scientific_name": "Ribes rubrum",
+    "search_keywords": {
+      "multilingual": [
+        "redcurrant fruit",
+        "红加仑",
+        "红醋栗",
+        "red currant",
+        "Ribes rubrum",
+        "Ribes rubrum fruit",
+        "红加仑 果实",
+        "红醋栗 果实"
+      ],
+      "cultivation": [
+        "redcurrant ripe fruit on bush",
+        "redcurrant orchard harvest fruit",
+        "Ribes rubrum fruit on bush",
+        "redcurrant fruit picking"
+      ],
+      "condition": [
+        "ripe redcurrant whole fruit close up",
+        "unripe redcurrant fruit on plant",
+        "redcurrant sliced fruit cross section",
+        "redcurrant fruit skin flesh seeds",
+        "redcurrant fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "redcurrant fruit",
+      "Ribes rubrum",
+      "红加仑",
+      "红醋栗",
+      "red currant",
+      "redcurrant fruit on bush",
+      "redcurrant sliced fruit",
+      "redcurrant harvest"
+    ],
+    "gbif_taxon_name": "Ribes rubrum",
+    "inat_taxon_name": "Ribes rubrum"
+  },
+  "black_mulberry": {
+    "display_name": "黑桑",
+    "output_subdir": "black_mulberry",
+    "scientific_name": "Morus nigra",
+    "search_keywords": {
+      "multilingual": [
+        "black mulberry fruit",
+        "黑桑",
+        "黑桑葚",
+        "Morus nigra",
+        "Morus nigra fruit",
+        "黑桑 果实",
+        "黑桑葚 果实"
+      ],
+      "cultivation": [
+        "black mulberry ripe fruit on tree",
+        "black mulberry orchard harvest fruit",
+        "Morus nigra fruit on tree",
+        "black mulberry fruit picking"
+      ],
+      "condition": [
+        "ripe black mulberry whole fruit close up",
+        "unripe black mulberry fruit on plant",
+        "black mulberry sliced fruit cross section",
+        "black mulberry fruit skin flesh seeds",
+        "black mulberry fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "black mulberry fruit",
+      "Morus nigra",
+      "黑桑",
+      "黑桑葚",
+      "black mulberry fruit on tree",
+      "black mulberry sliced fruit",
+      "black mulberry harvest"
+    ],
+    "gbif_taxon_name": "Morus nigra",
+    "inat_taxon_name": "Morus nigra"
+  },
+  "kiwi_chinensis": {
+    "display_name": "中华猕猴桃",
+    "output_subdir": "kiwi_chinensis",
+    "scientific_name": "Actinidia chinensis",
+    "search_keywords": {
+      "multilingual": [
+        "golden kiwifruit",
+        "中华猕猴桃",
+        "Chinese kiwi fruit",
+        "Actinidia chinensis",
+        "golden kiwifruit fruit",
+        "Actinidia chinensis fruit",
+        "中华猕猴桃 果实"
+      ],
+      "cultivation": [
+        "golden kiwifruit ripe fruit on vine",
+        "golden kiwifruit orchard harvest fruit",
+        "Actinidia chinensis fruit on vine",
+        "golden kiwifruit fruit picking"
+      ],
+      "condition": [
+        "ripe golden kiwifruit whole fruit close up",
+        "unripe golden kiwifruit fruit on plant",
+        "golden kiwifruit sliced fruit cross section",
+        "golden kiwifruit fruit skin flesh seeds",
+        "golden kiwifruit fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "golden kiwifruit",
+      "Actinidia chinensis",
+      "中华猕猴桃",
+      "Chinese kiwi fruit",
+      "golden kiwifruit fruit",
+      "golden kiwifruit fruit on vine",
+      "golden kiwifruit sliced fruit",
+      "golden kiwifruit harvest"
+    ],
+    "gbif_taxon_name": "Actinidia chinensis",
+    "inat_taxon_name": "Actinidia chinensis"
+  },
+  "kiwi_deliciosa": {
+    "display_name": "美味猕猴桃",
+    "output_subdir": "kiwi_deliciosa",
+    "scientific_name": "Actinidia deliciosa",
+    "search_keywords": {
+      "multilingual": [
+        "green kiwifruit",
+        "美味猕猴桃",
+        "fuzzy kiwi fruit",
+        "Actinidia deliciosa",
+        "green kiwifruit fruit",
+        "Actinidia deliciosa fruit",
+        "美味猕猴桃 果实"
+      ],
+      "cultivation": [
+        "green kiwifruit ripe fruit on vine",
+        "green kiwifruit orchard harvest fruit",
+        "Actinidia deliciosa fruit on vine",
+        "green kiwifruit fruit picking"
+      ],
+      "condition": [
+        "ripe green kiwifruit whole fruit close up",
+        "unripe green kiwifruit fruit on plant",
+        "green kiwifruit sliced fruit cross section",
+        "green kiwifruit fruit skin flesh seeds",
+        "green kiwifruit fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "green kiwifruit",
+      "Actinidia deliciosa",
+      "美味猕猴桃",
+      "fuzzy kiwi fruit",
+      "green kiwifruit fruit",
+      "green kiwifruit fruit on vine",
+      "green kiwifruit sliced fruit",
+      "green kiwifruit harvest"
+    ],
+    "gbif_taxon_name": "Actinidia deliciosa",
+    "inat_taxon_name": "Actinidia deliciosa"
+  },
+  "kiwiberry": {
+    "display_name": "软枣猕猴桃（奇异莓）",
+    "output_subdir": "kiwiberry",
+    "scientific_name": "Actinidia arguta",
+    "search_keywords": {
+      "multilingual": [
+        "hardy kiwi fruit",
+        "软枣猕猴桃",
+        "奇异莓",
+        "kiwiberry",
+        "Actinidia arguta",
+        "Actinidia arguta fruit",
+        "软枣猕猴桃 果实",
+        "奇异莓 果实"
+      ],
+      "cultivation": [
+        "hardy kiwi ripe fruit on vine",
+        "hardy kiwi orchard harvest fruit",
+        "Actinidia arguta fruit on vine",
+        "hardy kiwi fruit picking"
+      ],
+      "condition": [
+        "ripe hardy kiwi whole fruit close up",
+        "unripe hardy kiwi fruit on plant",
+        "hardy kiwi sliced fruit cross section",
+        "hardy kiwi fruit skin flesh seeds",
+        "hardy kiwi fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "hardy kiwi fruit",
+      "Actinidia arguta",
+      "软枣猕猴桃",
+      "奇异莓",
+      "kiwiberry",
+      "hardy kiwi fruit on vine",
+      "hardy kiwi sliced fruit",
+      "hardy kiwi harvest"
+    ],
+    "gbif_taxon_name": "Actinidia arguta",
+    "inat_taxon_name": "Actinidia arguta"
+  },
+  "black_sapote": {
+    "display_name": "黑柿",
+    "output_subdir": "black_sapote",
+    "scientific_name": "Diospyros nigra",
+    "search_keywords": {
+      "multilingual": [
+        "black sapote fruit",
+        "黑柿",
+        "chocolate pudding fruit",
+        "Diospyros nigra",
+        "Diospyros nigra fruit",
+        "黑柿 果实"
+      ],
+      "cultivation": [
+        "black sapote ripe fruit on tree",
+        "black sapote orchard harvest fruit",
+        "Diospyros nigra fruit on tree",
+        "black sapote fruit picking"
+      ],
+      "condition": [
+        "ripe black sapote whole fruit close up",
+        "unripe black sapote fruit on plant",
+        "black sapote sliced fruit cross section",
+        "black sapote fruit skin flesh seeds",
+        "black sapote fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "black sapote fruit",
+      "Diospyros nigra",
+      "黑柿",
+      "chocolate pudding fruit",
+      "black sapote fruit on tree",
+      "black sapote sliced fruit",
+      "black sapote harvest"
+    ],
+    "gbif_taxon_name": "Diospyros nigra",
+    "inat_taxon_name": "Diospyros nigra"
+  },
+  "goji": {
+    "display_name": "枸杞",
+    "output_subdir": "goji",
+    "scientific_name": "Lycium barbarum",
+    "search_keywords": {
+      "multilingual": [
+        "goji berry",
+        "枸杞",
+        "枸杞果",
+        "wolfberry fruit",
+        "Lycium barbarum",
+        "goji berry fruit",
+        "Lycium barbarum fruit",
+        "枸杞 果实",
+        "枸杞果 果实"
+      ],
+      "cultivation": [
+        "goji berry ripe fruit on bush",
+        "goji berry orchard harvest fruit",
+        "Lycium barbarum fruit on bush",
+        "goji berry fruit picking"
+      ],
+      "condition": [
+        "ripe goji berry whole fruit close up",
+        "unripe goji berry fruit on plant",
+        "goji berry sliced fruit cross section",
+        "goji berry fruit skin flesh seeds",
+        "goji berry fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "goji berry",
+      "Lycium barbarum",
+      "枸杞",
+      "枸杞果",
+      "wolfberry fruit",
+      "goji berry fruit",
+      "goji berry fruit on bush",
+      "goji berry sliced fruit",
+      "goji berry harvest"
+    ],
+    "gbif_taxon_name": "Lycium barbarum",
+    "inat_taxon_name": "Lycium barbarum"
+  },
+  "sea_buckthorn": {
+    "display_name": "沙棘",
+    "output_subdir": "sea_buckthorn",
+    "scientific_name": "Hippophae rhamnoides",
+    "search_keywords": {
+      "multilingual": [
+        "sea buckthorn berry",
+        "沙棘",
+        "沙棘果",
+        "seaberry fruit",
+        "Hippophae rhamnoides",
+        "sea buckthorn berry fruit",
+        "Hippophae rhamnoides fruit",
+        "沙棘 果实",
+        "沙棘果 果实"
+      ],
+      "cultivation": [
+        "sea buckthorn berry ripe fruit on shrub",
+        "sea buckthorn berry orchard harvest fruit",
+        "Hippophae rhamnoides fruit on shrub",
+        "sea buckthorn berry fruit picking"
+      ],
+      "condition": [
+        "ripe sea buckthorn berry whole fruit close up",
+        "unripe sea buckthorn berry fruit on plant",
+        "sea buckthorn berry sliced fruit cross section",
+        "sea buckthorn berry fruit skin flesh seeds",
+        "sea buckthorn berry fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "sea buckthorn berry",
+      "Hippophae rhamnoides",
+      "沙棘",
+      "沙棘果",
+      "seaberry fruit",
+      "sea buckthorn berry fruit",
+      "sea buckthorn berry fruit on shrub",
+      "sea buckthorn berry sliced fruit",
+      "sea buckthorn berry harvest"
+    ],
+    "gbif_taxon_name": "Hippophae rhamnoides",
+    "inat_taxon_name": "Hippophae rhamnoides"
+  },
+  "honeyberry": {
+    "display_name": "蓝靛果",
+    "output_subdir": "honeyberry",
+    "scientific_name": "Lonicera caerulea",
+    "search_keywords": {
+      "multilingual": [
+        "honeyberry fruit",
+        "蓝靛果",
+        "蓝靛果忍冬",
+        "haskap berry",
+        "Lonicera caerulea",
+        "Lonicera caerulea fruit",
+        "蓝靛果 果实",
+        "蓝靛果忍冬 果实"
+      ],
+      "cultivation": [
+        "honeyberry ripe fruit on bush",
+        "honeyberry orchard harvest fruit",
+        "Lonicera caerulea fruit on bush",
+        "honeyberry fruit picking"
+      ],
+      "condition": [
+        "ripe honeyberry whole fruit close up",
+        "unripe honeyberry fruit on plant",
+        "honeyberry sliced fruit cross section",
+        "honeyberry fruit skin flesh seeds",
+        "honeyberry fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "honeyberry fruit",
+      "Lonicera caerulea",
+      "蓝靛果",
+      "蓝靛果忍冬",
+      "haskap berry",
+      "honeyberry fruit on bush",
+      "honeyberry sliced fruit",
+      "honeyberry harvest"
+    ],
+    "gbif_taxon_name": "Lonicera caerulea",
+    "inat_taxon_name": "Lonicera caerulea"
+  },
+  "elderberry": {
+    "display_name": "接骨木果",
+    "output_subdir": "elderberry",
+    "scientific_name": "Sambucus nigra",
+    "search_keywords": {
+      "multilingual": [
+        "European elderberry",
+        "接骨木果",
+        "黑接骨木果",
+        "Sambucus nigra",
+        "European elderberry fruit",
+        "Sambucus nigra fruit",
+        "接骨木果 果实",
+        "黑接骨木果 果实"
+      ],
+      "cultivation": [
+        "European elderberry ripe fruit on shrub",
+        "European elderberry orchard harvest fruit",
+        "Sambucus nigra fruit on shrub",
+        "European elderberry fruit picking"
+      ],
+      "condition": [
+        "ripe European elderberry whole fruit close up",
+        "unripe European elderberry fruit on plant",
+        "European elderberry sliced fruit cross section",
+        "European elderberry fruit skin flesh seeds",
+        "European elderberry fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "European elderberry",
+      "Sambucus nigra",
+      "接骨木果",
+      "黑接骨木果",
+      "European elderberry fruit",
+      "European elderberry fruit on shrub",
+      "European elderberry sliced fruit",
+      "European elderberry harvest"
+    ],
+    "gbif_taxon_name": "Sambucus nigra",
+    "inat_taxon_name": "Sambucus nigra"
+  },
+  "wild_strawberry": {
+    "display_name": "野草莓",
+    "output_subdir": "wild_strawberry",
+    "scientific_name": "Fragaria vesca",
+    "search_keywords": {
+      "multilingual": [
+        "wild strawberry",
+        "野草莓",
+        "woodland strawberry",
+        "Fragaria vesca",
+        "wild strawberry fruit",
+        "Fragaria vesca fruit",
+        "野草莓 果实"
+      ],
+      "cultivation": [
+        "wild strawberry ripe fruit on plant",
+        "wild strawberry orchard harvest fruit",
+        "Fragaria vesca fruit on plant",
+        "wild strawberry fruit picking"
+      ],
+      "condition": [
+        "ripe wild strawberry whole fruit close up",
+        "unripe wild strawberry fruit on plant",
+        "wild strawberry sliced fruit cross section",
+        "wild strawberry fruit skin flesh seeds",
+        "wild strawberry fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "wild strawberry",
+      "Fragaria vesca",
+      "野草莓",
+      "woodland strawberry",
+      "wild strawberry fruit",
+      "wild strawberry fruit on plant",
+      "wild strawberry sliced fruit",
+      "wild strawberry harvest"
+    ],
+    "gbif_taxon_name": "Fragaria vesca",
+    "inat_taxon_name": "Fragaria vesca"
+  },
+  "aronia": {
+    "display_name": "黑果腺肋花楸（黑果花楸）",
+    "output_subdir": "aronia",
+    "scientific_name": "Aronia melanocarpa",
+    "search_keywords": {
+      "multilingual": [
+        "black chokeberry fruit",
+        "黑果腺肋花楸",
+        "黑果花楸",
+        "aronia berry",
+        "Aronia melanocarpa",
+        "Aronia melanocarpa fruit",
+        "黑果腺肋花楸 果实",
+        "黑果花楸 果实"
+      ],
+      "cultivation": [
+        "black chokeberry ripe fruit on shrub",
+        "black chokeberry orchard harvest fruit",
+        "Aronia melanocarpa fruit on shrub",
+        "black chokeberry fruit picking"
+      ],
+      "condition": [
+        "ripe black chokeberry whole fruit close up",
+        "unripe black chokeberry fruit on plant",
+        "black chokeberry sliced fruit cross section",
+        "black chokeberry fruit skin flesh seeds",
+        "black chokeberry fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "black chokeberry fruit",
+      "Aronia melanocarpa",
+      "黑果腺肋花楸",
+      "黑果花楸",
+      "aronia berry",
+      "black chokeberry fruit on shrub",
+      "black chokeberry sliced fruit",
+      "black chokeberry harvest"
+    ],
+    "gbif_taxon_name": "Aronia melanocarpa",
+    "inat_taxon_name": "Aronia melanocarpa"
+  },
+  "chestnut_rose": {
+    "display_name": "刺梨",
+    "output_subdir": "chestnut_rose",
+    "scientific_name": "Rosa roxburghii",
+    "search_keywords": {
+      "multilingual": [
+        "chestnut rose fruit",
+        "刺梨",
+        "刺梨果",
+        "Rosa roxburghii",
+        "Rosa roxburghii fruit",
+        "刺梨 果实",
+        "刺梨果 果实"
+      ],
+      "cultivation": [
+        "chestnut rose ripe fruit on shrub",
+        "chestnut rose orchard harvest fruit",
+        "Rosa roxburghii fruit on shrub",
+        "chestnut rose fruit picking"
+      ],
+      "condition": [
+        "ripe chestnut rose whole fruit close up",
+        "unripe chestnut rose fruit on plant",
+        "chestnut rose sliced fruit cross section",
+        "chestnut rose fruit skin flesh seeds",
+        "chestnut rose fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "chestnut rose fruit",
+      "Rosa roxburghii",
+      "刺梨",
+      "刺梨果",
+      "chestnut rose fruit on shrub",
+      "chestnut rose sliced fruit",
+      "chestnut rose harvest"
+    ],
+    "gbif_taxon_name": "Rosa roxburghii",
+    "inat_taxon_name": "Rosa roxburghii"
+  },
+  "schisandra": {
+    "display_name": "五味子",
+    "output_subdir": "schisandra",
+    "scientific_name": "Schisandra chinensis",
+    "search_keywords": {
+      "multilingual": [
+        "schisandra berry",
+        "五味子",
+        "五味子果",
+        "magnolia berry",
+        "Schisandra chinensis",
+        "schisandra berry fruit",
+        "Schisandra chinensis fruit",
+        "五味子 果实",
+        "五味子果 果实"
+      ],
+      "cultivation": [
+        "schisandra berry ripe fruit on vine",
+        "schisandra berry orchard harvest fruit",
+        "Schisandra chinensis fruit on vine",
+        "schisandra berry fruit picking"
+      ],
+      "condition": [
+        "ripe schisandra berry whole fruit close up",
+        "unripe schisandra berry fruit on plant",
+        "schisandra berry sliced fruit cross section",
+        "schisandra berry fruit skin flesh seeds",
+        "schisandra berry fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "schisandra berry",
+      "Schisandra chinensis",
+      "五味子",
+      "五味子果",
+      "magnolia berry",
+      "schisandra berry fruit",
+      "schisandra berry fruit on vine",
+      "schisandra berry sliced fruit",
+      "schisandra berry harvest"
+    ],
+    "gbif_taxon_name": "Schisandra chinensis",
+    "inat_taxon_name": "Schisandra chinensis"
+  },
+  "akebia": {
+    "display_name": "木通果（八月瓜）",
+    "output_subdir": "akebia",
+    "scientific_name": "Akebia quinata",
+    "search_keywords": {
+      "multilingual": [
+        "akebia fruit",
+        "木通果",
+        "八月瓜",
+        "chocolate vine fruit",
+        "Akebia quinata",
+        "Akebia quinata fruit",
+        "木通果 果实",
+        "八月瓜 果实"
+      ],
+      "cultivation": [
+        "akebia ripe fruit on vine",
+        "akebia orchard harvest fruit",
+        "Akebia quinata fruit on vine",
+        "akebia fruit picking"
+      ],
+      "condition": [
+        "ripe akebia whole fruit close up",
+        "unripe akebia fruit on plant",
+        "akebia sliced fruit cross section",
+        "akebia fruit skin flesh seeds",
+        "akebia fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "akebia fruit",
+      "Akebia quinata",
+      "木通果",
+      "八月瓜",
+      "chocolate vine fruit",
+      "akebia fruit on vine",
+      "akebia sliced fruit",
+      "akebia harvest"
+    ],
+    "gbif_taxon_name": "Akebia quinata",
+    "inat_taxon_name": "Akebia quinata"
+  },
+  "mock_strawberry": {
+    "display_name": "蛇莓",
+    "output_subdir": "mock_strawberry",
+    "scientific_name": "Duchesnea indica",
+    "search_keywords": {
+      "multilingual": [
+        "mock strawberry fruit",
+        "蛇莓",
+        "Indian strawberry fruit",
+        "Duchesnea indica",
+        "Duchesnea indica fruit",
+        "蛇莓 果实"
+      ],
+      "cultivation": [
+        "mock strawberry ripe fruit on plant",
+        "mock strawberry orchard harvest fruit",
+        "Duchesnea indica fruit on plant",
+        "mock strawberry fruit picking"
+      ],
+      "condition": [
+        "ripe mock strawberry whole fruit close up",
+        "unripe mock strawberry fruit on plant",
+        "mock strawberry sliced fruit cross section",
+        "mock strawberry fruit skin flesh seeds",
+        "mock strawberry fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "mock strawberry fruit",
+      "Duchesnea indica",
+      "蛇莓",
+      "Indian strawberry fruit",
+      "mock strawberry fruit on plant",
+      "mock strawberry sliced fruit",
+      "mock strawberry harvest"
+    ],
+    "gbif_taxon_name": "Duchesnea indica",
+    "inat_taxon_name": "Duchesnea indica"
+  },
+  "blood_orange": {
+    "display_name": "血橙",
+    "output_subdir": "blood_orange",
+    "scientific_name": "Citrus sinensis 'Blood orange'",
+    "search_keywords": {
+      "multilingual": [
+        "blood orange",
+        "血橙",
+        "red flesh orange",
+        "Citrus sinensis 'Blood orange'",
+        "blood orange fruit",
+        "Citrus sinensis 'Blood orange' fruit",
+        "血橙 果实"
+      ],
+      "cultivation": [
+        "blood orange ripe fruit on tree",
+        "blood orange orchard harvest fruit",
+        "Citrus sinensis 'Blood orange' fruit on tree",
+        "blood orange fruit picking"
+      ],
+      "condition": [
+        "ripe blood orange whole fruit close up",
+        "unripe blood orange fruit on plant",
+        "blood orange sliced fruit cross section",
+        "blood orange fruit skin flesh seeds",
+        "blood orange fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "blood orange",
+      "Citrus sinensis 'Blood orange'",
+      "血橙",
+      "red flesh orange",
+      "blood orange fruit",
+      "blood orange fruit on tree",
+      "blood orange sliced fruit",
+      "blood orange harvest"
+    ],
+    "gbif_taxon_name": "Citrus sinensis",
+    "inat_taxon_name": "Citrus sinensis"
+  },
+  "clementine": {
+    "display_name": "克里迈丁红橘",
+    "output_subdir": "clementine",
+    "scientific_name": "Citrus clementina",
+    "search_keywords": {
+      "multilingual": [
+        "clementine fruit",
+        "克里迈丁红橘",
+        "克莱门汀橘",
+        "Citrus clementina",
+        "Citrus clementina fruit",
+        "克里迈丁红橘 果实",
+        "克莱门汀橘 果实"
+      ],
+      "cultivation": [
+        "clementine ripe fruit on tree",
+        "clementine orchard harvest fruit",
+        "Citrus clementina fruit on tree",
+        "clementine fruit picking"
+      ],
+      "condition": [
+        "ripe clementine whole fruit close up",
+        "unripe clementine fruit on plant",
+        "clementine sliced fruit cross section",
+        "clementine fruit skin flesh seeds",
+        "clementine fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "clementine fruit",
+      "Citrus clementina",
+      "克里迈丁红橘",
+      "克莱门汀橘",
+      "clementine fruit on tree",
+      "clementine sliced fruit",
+      "clementine harvest"
+    ],
+    "gbif_taxon_name": "Citrus clementina",
+    "inat_taxon_name": "Citrus clementina"
+  },
+  "pomelo": {
+    "display_name": "柚子",
+    "output_subdir": "pomelo",
+    "scientific_name": "Citrus maxima",
+    "search_keywords": {
+      "multilingual": [
+        "pomelo fruit",
+        "柚子",
+        "文旦",
+        "pummelo",
+        "Citrus maxima",
+        "Citrus maxima fruit",
+        "柚子 果实",
+        "文旦 果实"
+      ],
+      "cultivation": [
+        "pomelo ripe fruit on tree",
+        "pomelo orchard harvest fruit",
+        "Citrus maxima fruit on tree",
+        "pomelo fruit picking"
+      ],
+      "condition": [
+        "ripe pomelo whole fruit close up",
+        "unripe pomelo fruit on plant",
+        "pomelo sliced fruit cross section",
+        "pomelo fruit skin flesh seeds",
+        "pomelo fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "pomelo fruit",
+      "Citrus maxima",
+      "柚子",
+      "文旦",
+      "pummelo",
+      "pomelo fruit on tree",
+      "pomelo sliced fruit",
+      "pomelo harvest"
+    ],
+    "gbif_taxon_name": "Citrus maxima",
+    "inat_taxon_name": "Citrus maxima"
+  },
+  "grapefruit": {
+    "display_name": "葡萄柚（西柚）",
+    "output_subdir": "grapefruit",
+    "scientific_name": "Citrus paradisi",
+    "search_keywords": {
+      "multilingual": [
+        "grapefruit",
+        "葡萄柚",
+        "西柚",
+        "Citrus paradisi",
+        "grapefruit fruit",
+        "Citrus paradisi fruit",
+        "葡萄柚 果实",
+        "西柚 果实"
+      ],
+      "cultivation": [
+        "grapefruit ripe fruit on tree",
+        "grapefruit orchard harvest fruit",
+        "Citrus paradisi fruit on tree",
+        "grapefruit fruit picking"
+      ],
+      "condition": [
+        "ripe grapefruit whole fruit close up",
+        "unripe grapefruit fruit on plant",
+        "grapefruit sliced fruit cross section",
+        "grapefruit fruit skin flesh seeds",
+        "grapefruit fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "grapefruit",
+      "Citrus paradisi",
+      "葡萄柚",
+      "西柚",
+      "grapefruit fruit",
+      "grapefruit fruit on tree",
+      "grapefruit sliced fruit",
+      "grapefruit harvest"
+    ],
+    "gbif_taxon_name": "Citrus paradisi",
+    "inat_taxon_name": "Citrus paradisi"
+  },
+  "key_lime": {
+    "display_name": "青柠（莱姆）",
+    "output_subdir": "key_lime",
+    "scientific_name": "Citrus aurantiifolia",
+    "search_keywords": {
+      "multilingual": [
+        "key lime fruit",
+        "青柠",
+        "莱姆",
+        "Mexican lime",
+        "Citrus aurantiifolia",
+        "Citrus aurantiifolia fruit",
+        "青柠 果实",
+        "莱姆 果实"
+      ],
+      "cultivation": [
+        "key lime ripe fruit on tree",
+        "key lime orchard harvest fruit",
+        "Citrus aurantiifolia fruit on tree",
+        "key lime fruit picking"
+      ],
+      "condition": [
+        "ripe key lime whole fruit close up",
+        "unripe key lime fruit on plant",
+        "key lime sliced fruit cross section",
+        "key lime fruit skin flesh seeds",
+        "key lime fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "key lime fruit",
+      "Citrus aurantiifolia",
+      "青柠",
+      "莱姆",
+      "Mexican lime",
+      "key lime fruit on tree",
+      "key lime sliced fruit",
+      "key lime harvest"
+    ],
+    "gbif_taxon_name": "Citrus aurantiifolia",
+    "inat_taxon_name": "Citrus aurantiifolia"
+  },
+  "finger_lime": {
+    "display_name": "指橙",
+    "output_subdir": "finger_lime",
+    "scientific_name": "Citrus australasica",
+    "search_keywords": {
+      "multilingual": [
+        "finger lime fruit",
+        "指橙",
+        "Australian finger lime",
+        "citrus caviar",
+        "Citrus australasica",
+        "Citrus australasica fruit",
+        "指橙 果实"
+      ],
+      "cultivation": [
+        "finger lime ripe fruit on tree",
+        "finger lime orchard harvest fruit",
+        "Citrus australasica fruit on tree",
+        "finger lime fruit picking"
+      ],
+      "condition": [
+        "ripe finger lime whole fruit close up",
+        "unripe finger lime fruit on plant",
+        "finger lime sliced fruit cross section",
+        "finger lime fruit skin flesh seeds",
+        "finger lime fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "finger lime fruit",
+      "Citrus australasica",
+      "指橙",
+      "Australian finger lime",
+      "citrus caviar",
+      "finger lime fruit on tree",
+      "finger lime sliced fruit",
+      "finger lime harvest"
+    ],
+    "gbif_taxon_name": "Citrus australasica",
+    "inat_taxon_name": "Citrus australasica"
+  },
+  "kumquat": {
+    "display_name": "金柑（金桔）",
+    "output_subdir": "kumquat",
+    "scientific_name": "Citrus japonica",
+    "search_keywords": {
+      "multilingual": [
+        "kumquat fruit",
+        "金柑",
+        "金桔",
+        "金橘",
+        "Citrus japonica",
+        "Citrus japonica fruit",
+        "金柑 果实",
+        "金桔 果实"
+      ],
+      "cultivation": [
+        "kumquat ripe fruit on tree",
+        "kumquat orchard harvest fruit",
+        "Citrus japonica fruit on tree",
+        "kumquat fruit picking"
+      ],
+      "condition": [
+        "ripe kumquat whole fruit close up",
+        "unripe kumquat fruit on plant",
+        "kumquat sliced fruit cross section",
+        "kumquat fruit skin flesh seeds",
+        "kumquat fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "kumquat fruit",
+      "Citrus japonica",
+      "金柑",
+      "金桔",
+      "金橘",
+      "kumquat fruit on tree",
+      "kumquat sliced fruit",
+      "kumquat harvest"
+    ],
+    "gbif_taxon_name": "Citrus japonica",
+    "inat_taxon_name": "Citrus japonica"
+  },
+  "citron": {
+    "display_name": "香橼",
+    "output_subdir": "citron",
+    "scientific_name": "Citrus medica",
+    "search_keywords": {
+      "multilingual": [
+        "citron fruit",
+        "香橼",
+        "枸橼",
+        "cedrat fruit",
+        "Citrus medica",
+        "Citrus medica fruit",
+        "香橼 果实",
+        "枸橼 果实"
+      ],
+      "cultivation": [
+        "citron ripe fruit on tree",
+        "citron orchard harvest fruit",
+        "Citrus medica fruit on tree",
+        "citron fruit picking"
+      ],
+      "condition": [
+        "ripe citron whole fruit close up",
+        "unripe citron fruit on plant",
+        "citron sliced fruit cross section",
+        "citron fruit skin flesh seeds",
+        "citron fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "citron fruit",
+      "Citrus medica",
+      "香橼",
+      "枸橼",
+      "cedrat fruit",
+      "citron fruit on tree",
+      "citron sliced fruit",
+      "citron harvest"
+    ],
+    "gbif_taxon_name": "Citrus medica",
+    "inat_taxon_name": "Citrus medica"
+  },
+  "buddhas_hand": {
+    "display_name": "佛手柑",
+    "output_subdir": "buddhas_hand",
+    "scientific_name": "Citrus medica var. sarcodactylis",
+    "search_keywords": {
+      "multilingual": [
+        "Buddha's hand citron",
+        "佛手柑",
+        "佛手果",
+        "fingered citron",
+        "Citrus medica var. sarcodactylis",
+        "Buddha's hand citron fruit",
+        "Citrus medica var. sarcodactylis fruit",
+        "佛手柑 果实",
+        "佛手果 果实"
+      ],
+      "cultivation": [
+        "Buddha's hand citron ripe fruit on tree",
+        "Buddha's hand citron orchard harvest fruit",
+        "Citrus medica var. sarcodactylis fruit on tree",
+        "Buddha's hand citron fruit picking"
+      ],
+      "condition": [
+        "ripe Buddha's hand citron whole fruit close up",
+        "unripe Buddha's hand citron fruit on plant",
+        "Buddha's hand citron sliced fruit cross section",
+        "Buddha's hand citron fruit skin flesh seeds",
+        "Buddha's hand citron fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "Buddha's hand citron",
+      "Citrus medica var. sarcodactylis",
+      "佛手柑",
+      "佛手果",
+      "fingered citron",
+      "Buddha's hand citron fruit",
+      "Buddha's hand citron fruit on tree",
+      "Buddha's hand citron sliced fruit",
+      "Buddha's hand citron harvest"
+    ],
+    "gbif_taxon_name": "Citrus medica",
+    "inat_taxon_name": "Citrus medica"
+  },
+  "bitter_orange": {
+    "display_name": "苦橙",
+    "output_subdir": "bitter_orange",
+    "scientific_name": "Citrus aurantium",
+    "search_keywords": {
+      "multilingual": [
+        "bitter orange fruit",
+        "苦橙",
+        "Seville orange",
+        "Citrus aurantium",
+        "Citrus aurantium fruit",
+        "苦橙 果实"
+      ],
+      "cultivation": [
+        "bitter orange ripe fruit on tree",
+        "bitter orange orchard harvest fruit",
+        "Citrus aurantium fruit on tree",
+        "bitter orange fruit picking"
+      ],
+      "condition": [
+        "ripe bitter orange whole fruit close up",
+        "unripe bitter orange fruit on plant",
+        "bitter orange sliced fruit cross section",
+        "bitter orange fruit skin flesh seeds",
+        "bitter orange fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "bitter orange fruit",
+      "Citrus aurantium",
+      "苦橙",
+      "Seville orange",
+      "bitter orange fruit on tree",
+      "bitter orange sliced fruit",
+      "bitter orange harvest"
+    ],
+    "gbif_taxon_name": "Citrus aurantium",
+    "inat_taxon_name": "Citrus aurantium"
+  },
+  "sweet_lime": {
+    "display_name": "酸橙（青柠酸橙）",
+    "output_subdir": "sweet_lime",
+    "scientific_name": "Citrus limetta",
+    "search_keywords": {
+      "multilingual": [
+        "sweet lime fruit",
+        "酸橙",
+        "青柠酸橙",
+        "mosambi fruit",
+        "Citrus limetta",
+        "Citrus limetta fruit",
+        "酸橙 果实",
+        "青柠酸橙 果实"
+      ],
+      "cultivation": [
+        "sweet lime ripe fruit on tree",
+        "sweet lime orchard harvest fruit",
+        "Citrus limetta fruit on tree",
+        "sweet lime fruit picking"
+      ],
+      "condition": [
+        "ripe sweet lime whole fruit close up",
+        "unripe sweet lime fruit on plant",
+        "sweet lime sliced fruit cross section",
+        "sweet lime fruit skin flesh seeds",
+        "sweet lime fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "sweet lime fruit",
+      "Citrus limetta",
+      "酸橙",
+      "青柠酸橙",
+      "mosambi fruit",
+      "sweet lime fruit on tree",
+      "sweet lime sliced fruit",
+      "sweet lime harvest"
+    ],
+    "gbif_taxon_name": "Citrus limetta",
+    "inat_taxon_name": "Citrus limetta"
+  },
+  "trifoliate_orange": {
+    "display_name": "枳（枸橘）",
+    "output_subdir": "trifoliate_orange",
+    "scientific_name": "Citrus trifoliata",
+    "search_keywords": {
+      "multilingual": [
+        "trifoliate orange fruit",
+        "枳",
+        "枸橘",
+        "hardy orange fruit",
+        "Citrus trifoliata",
+        "Citrus trifoliata fruit",
+        "枳 果实",
+        "枸橘 果实"
+      ],
+      "cultivation": [
+        "trifoliate orange ripe fruit on tree",
+        "trifoliate orange orchard harvest fruit",
+        "Citrus trifoliata fruit on tree",
+        "trifoliate orange fruit picking"
+      ],
+      "condition": [
+        "ripe trifoliate orange whole fruit close up",
+        "unripe trifoliate orange fruit on plant",
+        "trifoliate orange sliced fruit cross section",
+        "trifoliate orange fruit skin flesh seeds",
+        "trifoliate orange fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "trifoliate orange fruit",
+      "Citrus trifoliata",
+      "枳",
+      "枸橘",
+      "hardy orange fruit",
+      "trifoliate orange fruit on tree",
+      "trifoliate orange sliced fruit",
+      "trifoliate orange harvest"
+    ],
+    "gbif_taxon_name": "Citrus trifoliata",
+    "inat_taxon_name": "Citrus trifoliata"
+  },
+  "yuzu": {
+    "display_name": "日本柚子（香橙）",
+    "output_subdir": "yuzu",
+    "scientific_name": "Citrus junos",
+    "search_keywords": {
+      "multilingual": [
+        "yuzu fruit",
+        "日本柚子",
+        "香橙",
+        "柚子香橙",
+        "Citrus junos",
+        "Citrus junos fruit",
+        "日本柚子 果实",
+        "香橙 果实"
+      ],
+      "cultivation": [
+        "yuzu ripe fruit on tree",
+        "yuzu orchard harvest fruit",
+        "Citrus junos fruit on tree",
+        "yuzu fruit picking"
+      ],
+      "condition": [
+        "ripe yuzu whole fruit close up",
+        "unripe yuzu fruit on plant",
+        "yuzu sliced fruit cross section",
+        "yuzu fruit skin flesh seeds",
+        "yuzu fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "yuzu fruit",
+      "Citrus junos",
+      "日本柚子",
+      "香橙",
+      "柚子香橙",
+      "yuzu fruit on tree",
+      "yuzu sliced fruit",
+      "yuzu harvest"
+    ],
+    "gbif_taxon_name": "Citrus junos",
+    "inat_taxon_name": "Citrus junos"
+  },
+  "w_murcott": {
+    "display_name": "沃柑",
+    "output_subdir": "w_murcott",
+    "scientific_name": "Citrus reticulata 'W. Murcott'",
+    "search_keywords": {
+      "multilingual": [
+        "W Murcott mandarin",
+        "沃柑",
+        "Afourer mandarin",
+        "Citrus reticulata 'W. Murcott'",
+        "W Murcott mandarin fruit",
+        "Citrus reticulata 'W. Murcott' fruit",
+        "沃柑 果实"
+      ],
+      "cultivation": [
+        "W Murcott mandarin ripe fruit on tree",
+        "W Murcott mandarin orchard harvest fruit",
+        "Citrus reticulata 'W. Murcott' fruit on tree",
+        "W Murcott mandarin fruit picking"
+      ],
+      "condition": [
+        "ripe W Murcott mandarin whole fruit close up",
+        "unripe W Murcott mandarin fruit on plant",
+        "W Murcott mandarin sliced fruit cross section",
+        "W Murcott mandarin fruit skin flesh seeds",
+        "W Murcott mandarin fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "W Murcott mandarin",
+      "Citrus reticulata 'W. Murcott'",
+      "沃柑",
+      "Afourer mandarin",
+      "W Murcott mandarin fruit",
+      "W Murcott mandarin fruit on tree",
+      "W Murcott mandarin sliced fruit",
+      "W Murcott mandarin harvest"
+    ],
+    "gbif_taxon_name": "Citrus reticulata",
+    "inat_taxon_name": "Citrus reticulata"
+  },
+  "shatian_pomelo": {
+    "display_name": "沙田柚",
+    "output_subdir": "shatian_pomelo",
+    "scientific_name": "Citrus maxima 'Shatinyu'",
+    "search_keywords": {
+      "multilingual": [
+        "Shatian pomelo",
+        "沙田柚",
+        "Shatinyu pomelo",
+        "Citrus maxima 'Shatinyu'",
+        "Shatian pomelo fruit",
+        "Citrus maxima 'Shatinyu' fruit",
+        "沙田柚 果实"
+      ],
+      "cultivation": [
+        "Shatian pomelo ripe fruit on tree",
+        "Shatian pomelo orchard harvest fruit",
+        "Citrus maxima 'Shatinyu' fruit on tree",
+        "Shatian pomelo fruit picking"
+      ],
+      "condition": [
+        "ripe Shatian pomelo whole fruit close up",
+        "unripe Shatian pomelo fruit on plant",
+        "Shatian pomelo sliced fruit cross section",
+        "Shatian pomelo fruit skin flesh seeds",
+        "Shatian pomelo fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "Shatian pomelo",
+      "Citrus maxima 'Shatinyu'",
+      "沙田柚",
+      "Shatinyu pomelo",
+      "Shatian pomelo fruit",
+      "Shatian pomelo fruit on tree",
+      "Shatian pomelo sliced fruit",
+      "Shatian pomelo harvest"
+    ],
+    "gbif_taxon_name": "Citrus maxima",
+    "inat_taxon_name": "Citrus maxima"
+  },
+  "daidai": {
+    "display_name": "代代花果",
+    "output_subdir": "daidai",
+    "scientific_name": "Citrus aurantium var. daidai",
+    "search_keywords": {
+      "multilingual": [
+        "daidai orange fruit",
+        "代代花果",
+        "代代橙",
+        "Japanese bitter orange",
+        "Citrus aurantium var. daidai",
+        "Citrus aurantium var. daidai fruit",
+        "代代花果 果实",
+        "代代橙 果实"
+      ],
+      "cultivation": [
+        "daidai orange ripe fruit on tree",
+        "daidai orange orchard harvest fruit",
+        "Citrus aurantium var. daidai fruit on tree",
+        "daidai orange fruit picking"
+      ],
+      "condition": [
+        "ripe daidai orange whole fruit close up",
+        "unripe daidai orange fruit on plant",
+        "daidai orange sliced fruit cross section",
+        "daidai orange fruit skin flesh seeds",
+        "daidai orange fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "daidai orange fruit",
+      "Citrus aurantium var. daidai",
+      "代代花果",
+      "代代橙",
+      "Japanese bitter orange",
+      "daidai orange fruit on tree",
+      "daidai orange sliced fruit",
+      "daidai orange harvest"
+    ],
+    "gbif_taxon_name": "Citrus aurantium",
+    "inat_taxon_name": "Citrus aurantium"
+  },
+  "muskmelon": {
+    "display_name": "甜瓜（香瓜/薄皮甜瓜）",
+    "output_subdir": "muskmelon",
+    "scientific_name": "Cucumis melo",
+    "search_keywords": {
+      "multilingual": [
+        "muskmelon fruit",
+        "甜瓜",
+        "香瓜",
+        "薄皮甜瓜",
+        "Cucumis melo",
+        "Cucumis melo fruit",
+        "甜瓜 果实",
+        "香瓜 果实"
+      ],
+      "cultivation": [
+        "muskmelon ripe fruit on vine",
+        "muskmelon orchard harvest fruit",
+        "Cucumis melo fruit on vine",
+        "muskmelon fruit picking"
+      ],
+      "condition": [
+        "ripe muskmelon whole fruit close up",
+        "unripe muskmelon fruit on plant",
+        "muskmelon sliced fruit cross section",
+        "muskmelon fruit skin flesh seeds",
+        "muskmelon fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "muskmelon fruit",
+      "Cucumis melo",
+      "甜瓜",
+      "香瓜",
+      "薄皮甜瓜",
+      "muskmelon fruit on vine",
+      "muskmelon sliced fruit",
+      "muskmelon harvest"
+    ],
+    "gbif_taxon_name": "Cucumis melo",
+    "inat_taxon_name": "Cucumis melo"
+  },
+  "hami_melon": {
+    "display_name": "哈密瓜",
+    "output_subdir": "hami_melon",
+    "scientific_name": "Cucumis melo var. saccharinus",
+    "search_keywords": {
+      "multilingual": [
+        "Hami melon",
+        "哈密瓜",
+        "Hami cantaloupe",
+        "Cucumis melo var. saccharinus",
+        "Hami melon fruit",
+        "Cucumis melo var. saccharinus fruit",
+        "哈密瓜 果实"
+      ],
+      "cultivation": [
+        "Hami melon ripe fruit on vine",
+        "Hami melon orchard harvest fruit",
+        "Cucumis melo var. saccharinus fruit on vine",
+        "Hami melon fruit picking"
+      ],
+      "condition": [
+        "ripe Hami melon whole fruit close up",
+        "unripe Hami melon fruit on plant",
+        "Hami melon sliced fruit cross section",
+        "Hami melon fruit skin flesh seeds",
+        "Hami melon fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "Hami melon",
+      "Cucumis melo var. saccharinus",
+      "哈密瓜",
+      "Hami cantaloupe",
+      "Hami melon fruit",
+      "Hami melon fruit on vine",
+      "Hami melon sliced fruit",
+      "Hami melon harvest"
+    ],
+    "gbif_taxon_name": "Cucumis melo",
+    "inat_taxon_name": "Cucumis melo"
+  },
+  "honeydew_melon": {
+    "display_name": "白兰瓜",
+    "output_subdir": "honeydew_melon",
+    "scientific_name": "Cucumis melo var. inodorus",
+    "search_keywords": {
+      "multilingual": [
+        "Bailan melon",
+        "白兰瓜",
+        "honeydew melon",
+        "Cucumis melo var. inodorus",
+        "Bailan melon fruit",
+        "Cucumis melo var. inodorus fruit",
+        "白兰瓜 果实"
+      ],
+      "cultivation": [
+        "Bailan melon ripe fruit on vine",
+        "Bailan melon orchard harvest fruit",
+        "Cucumis melo var. inodorus fruit on vine",
+        "Bailan melon fruit picking"
+      ],
+      "condition": [
+        "ripe Bailan melon whole fruit close up",
+        "unripe Bailan melon fruit on plant",
+        "Bailan melon sliced fruit cross section",
+        "Bailan melon fruit skin flesh seeds",
+        "Bailan melon fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "Bailan melon",
+      "Cucumis melo var. inodorus",
+      "白兰瓜",
+      "honeydew melon",
+      "Bailan melon fruit",
+      "Bailan melon fruit on vine",
+      "Bailan melon sliced fruit",
+      "Bailan melon harvest"
+    ],
+    "gbif_taxon_name": "Cucumis melo",
+    "inat_taxon_name": "Cucumis melo"
+  },
+  "netted_melon": {
+    "display_name": "网纹甜瓜",
+    "output_subdir": "netted_melon",
+    "scientific_name": "Cucumis melo var. reticulatus",
+    "search_keywords": {
+      "multilingual": [
+        "netted melon",
+        "网纹甜瓜",
+        "cantaloupe melon",
+        "Cucumis melo var. reticulatus",
+        "netted melon fruit",
+        "Cucumis melo var. reticulatus fruit",
+        "网纹甜瓜 果实"
+      ],
+      "cultivation": [
+        "netted melon ripe fruit on vine",
+        "netted melon orchard harvest fruit",
+        "Cucumis melo var. reticulatus fruit on vine",
+        "netted melon fruit picking"
+      ],
+      "condition": [
+        "ripe netted melon whole fruit close up",
+        "unripe netted melon fruit on plant",
+        "netted melon sliced fruit cross section",
+        "netted melon fruit skin flesh seeds",
+        "netted melon fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "netted melon",
+      "Cucumis melo var. reticulatus",
+      "网纹甜瓜",
+      "cantaloupe melon",
+      "netted melon fruit",
+      "netted melon fruit on vine",
+      "netted melon sliced fruit",
+      "netted melon harvest"
+    ],
+    "gbif_taxon_name": "Cucumis melo",
+    "inat_taxon_name": "Cucumis melo"
+  },
+  "horn_melon": {
+    "display_name": "羊角蜜甜瓜",
+    "output_subdir": "horn_melon",
+    "scientific_name": "Cucumis melo var. makuwa",
+    "search_keywords": {
+      "multilingual": [
+        "horn honey melon",
+        "羊角蜜甜瓜",
+        "羊角蜜",
+        "makuwa melon",
+        "Cucumis melo var. makuwa",
+        "horn honey melon fruit",
+        "Cucumis melo var. makuwa fruit",
+        "羊角蜜甜瓜 果实",
+        "羊角蜜 果实"
+      ],
+      "cultivation": [
+        "horn honey melon ripe fruit on vine",
+        "horn honey melon orchard harvest fruit",
+        "Cucumis melo var. makuwa fruit on vine",
+        "horn honey melon fruit picking"
+      ],
+      "condition": [
+        "ripe horn honey melon whole fruit close up",
+        "unripe horn honey melon fruit on plant",
+        "horn honey melon sliced fruit cross section",
+        "horn honey melon fruit skin flesh seeds",
+        "horn honey melon fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "horn honey melon",
+      "Cucumis melo var. makuwa",
+      "羊角蜜甜瓜",
+      "羊角蜜",
+      "makuwa melon",
+      "horn honey melon fruit",
+      "horn honey melon fruit on vine",
+      "horn honey melon sliced fruit",
+      "horn honey melon harvest"
+    ],
+    "gbif_taxon_name": "Cucumis melo",
+    "inat_taxon_name": "Cucumis melo"
+  },
+  "horned_melon": {
+    "display_name": "刺角瓜（火参果）",
+    "output_subdir": "horned_melon",
+    "scientific_name": "Cucumis metuliferus",
+    "search_keywords": {
+      "multilingual": [
+        "African horned melon",
+        "刺角瓜",
+        "火参果",
+        "kiwano fruit",
+        "Cucumis metuliferus",
+        "African horned melon fruit",
+        "Cucumis metuliferus fruit",
+        "刺角瓜 果实",
+        "火参果 果实"
+      ],
+      "cultivation": [
+        "African horned melon ripe fruit on vine",
+        "African horned melon orchard harvest fruit",
+        "Cucumis metuliferus fruit on vine",
+        "African horned melon fruit picking"
+      ],
+      "condition": [
+        "ripe African horned melon whole fruit close up",
+        "unripe African horned melon fruit on plant",
+        "African horned melon sliced fruit cross section",
+        "African horned melon fruit skin flesh seeds",
+        "African horned melon fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "African horned melon",
+      "Cucumis metuliferus",
+      "刺角瓜",
+      "火参果",
+      "kiwano fruit",
+      "African horned melon fruit",
+      "African horned melon fruit on vine",
+      "African horned melon sliced fruit",
+      "African horned melon harvest"
+    ],
+    "gbif_taxon_name": "Cucumis metuliferus",
+    "inat_taxon_name": "Cucumis metuliferus"
+  },
+  "pepino": {
+    "display_name": "人参果（香瓜茄）",
+    "output_subdir": "pepino",
+    "scientific_name": "Solanum muricatum",
+    "search_keywords": {
+      "multilingual": [
+        "pepino melon fruit",
+        "人参果",
+        "香瓜茄",
+        "sweet cucumber fruit",
+        "Solanum muricatum",
+        "Solanum muricatum fruit",
+        "人参果 果实",
+        "香瓜茄 果实"
+      ],
+      "cultivation": [
+        "pepino melon ripe fruit on plant",
+        "pepino melon orchard harvest fruit",
+        "Solanum muricatum fruit on plant",
+        "pepino melon fruit picking"
+      ],
+      "condition": [
+        "ripe pepino melon whole fruit close up",
+        "unripe pepino melon fruit on plant",
+        "pepino melon sliced fruit cross section",
+        "pepino melon fruit skin flesh seeds",
+        "pepino melon fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "pepino melon fruit",
+      "Solanum muricatum",
+      "人参果",
+      "香瓜茄",
+      "sweet cucumber fruit",
+      "pepino melon fruit on plant",
+      "pepino melon sliced fruit",
+      "pepino melon harvest"
+    ],
+    "gbif_taxon_name": "Solanum muricatum",
+    "inat_taxon_name": "Solanum muricatum"
+  },
+  "snake_gourd": {
+    "display_name": "芭蕉柑瓜（蛇瓜鲜食种）",
+    "output_subdir": "snake_gourd",
+    "scientific_name": "Trichosanthes cucumerina",
+    "search_keywords": {
+      "multilingual": [
+        "snake gourd fruit",
+        "芭蕉柑瓜",
+        "蛇瓜",
+        "snake tomato fruit",
+        "Trichosanthes cucumerina",
+        "Trichosanthes cucumerina fruit",
+        "芭蕉柑瓜 果实",
+        "蛇瓜 果实"
+      ],
+      "cultivation": [
+        "snake gourd ripe fruit on vine",
+        "snake gourd orchard harvest fruit",
+        "Trichosanthes cucumerina fruit on vine",
+        "snake gourd fruit picking"
+      ],
+      "condition": [
+        "ripe snake gourd whole fruit close up",
+        "unripe snake gourd fruit on plant",
+        "snake gourd sliced fruit cross section",
+        "snake gourd fruit skin flesh seeds",
+        "snake gourd fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "snake gourd fruit",
+      "Trichosanthes cucumerina",
+      "芭蕉柑瓜",
+      "蛇瓜",
+      "snake tomato fruit",
+      "snake gourd fruit on vine",
+      "snake gourd sliced fruit",
+      "snake gourd harvest"
+    ],
+    "gbif_taxon_name": "Trichosanthes cucumerina",
+    "inat_taxon_name": "Trichosanthes cucumerina"
+  },
+  "plantain": {
+    "display_name": "大蕉（芭蕉属食用蕉）",
+    "output_subdir": "plantain",
+    "scientific_name": "Musa balbisiana",
+    "search_keywords": {
+      "multilingual": [
+        "plantain banana fruit",
+        "大蕉",
+        "芭蕉",
+        "Musa balbisiana fruit",
+        "Musa balbisiana",
+        "大蕉 果实",
+        "芭蕉 果实"
+      ],
+      "cultivation": [
+        "plantain banana ripe fruit on tree",
+        "plantain banana orchard harvest fruit",
+        "Musa balbisiana fruit on tree",
+        "plantain banana fruit picking"
+      ],
+      "condition": [
+        "ripe plantain banana whole fruit close up",
+        "unripe plantain banana fruit on plant",
+        "plantain banana sliced fruit cross section",
+        "plantain banana fruit skin flesh seeds",
+        "plantain banana fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "plantain banana fruit",
+      "Musa balbisiana",
+      "大蕉",
+      "芭蕉",
+      "Musa balbisiana fruit",
+      "plantain banana fruit on tree",
+      "plantain banana sliced fruit",
+      "plantain banana harvest"
+    ],
+    "gbif_taxon_name": "Musa balbisiana",
+    "inat_taxon_name": "Musa balbisiana"
+  },
+  "dragon_fruit": {
+    "display_name": "火龙果（白肉/红肉）",
+    "output_subdir": "dragon_fruit",
+    "scientific_name": "Selenicereus undatus",
+    "search_keywords": {
+      "multilingual": [
+        "dragon fruit",
+        "火龙果",
+        "红心火龙果",
+        "pitaya fruit",
+        "Selenicereus undatus",
+        "Selenicereus undatus fruit",
+        "火龙果 果实",
+        "红心火龙果 果实"
+      ],
+      "cultivation": [
+        "dragon ripe fruit on cactus",
+        "dragon orchard harvest fruit",
+        "Selenicereus undatus fruit on cactus",
+        "dragon fruit picking"
+      ],
+      "condition": [
+        "ripe dragon whole fruit close up",
+        "unripe dragon fruit on plant",
+        "dragon sliced fruit cross section",
+        "dragon fruit skin flesh seeds",
+        "dragon fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "dragon fruit",
+      "Selenicereus undatus",
+      "火龙果",
+      "红心火龙果",
+      "pitaya fruit",
+      "dragon fruit on cactus",
+      "dragon sliced fruit",
+      "dragon harvest"
+    ],
+    "gbif_taxon_name": "Selenicereus undatus",
+    "inat_taxon_name": "Selenicereus undatus"
+  },
+  "yellow_dragon_fruit": {
+    "display_name": "黄龙果（麒麟果/燕窝果）",
+    "output_subdir": "yellow_dragon_fruit",
+    "scientific_name": "Selenicereus megalanthus",
+    "search_keywords": {
+      "multilingual": [
+        "yellow dragon fruit",
+        "黄龙果",
+        "麒麟果",
+        "燕窝果",
+        "Selenicereus megalanthus",
+        "Selenicereus megalanthus fruit",
+        "黄龙果 果实",
+        "麒麟果 果实"
+      ],
+      "cultivation": [
+        "yellow dragon ripe fruit on cactus",
+        "yellow dragon orchard harvest fruit",
+        "Selenicereus megalanthus fruit on cactus",
+        "yellow dragon fruit picking"
+      ],
+      "condition": [
+        "ripe yellow dragon whole fruit close up",
+        "unripe yellow dragon fruit on plant",
+        "yellow dragon sliced fruit cross section",
+        "yellow dragon fruit skin flesh seeds",
+        "yellow dragon fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "yellow dragon fruit",
+      "Selenicereus megalanthus",
+      "黄龙果",
+      "麒麟果",
+      "燕窝果",
+      "yellow dragon fruit on cactus",
+      "yellow dragon sliced fruit",
+      "yellow dragon harvest"
+    ],
+    "gbif_taxon_name": "Selenicereus megalanthus",
+    "inat_taxon_name": "Selenicereus megalanthus"
+  },
+  "rambutan": {
+    "display_name": "红毛丹",
+    "output_subdir": "rambutan",
+    "scientific_name": "Nephelium lappaceum",
+    "search_keywords": {
+      "multilingual": [
+        "rambutan fruit",
+        "红毛丹",
+        "hairy lychee fruit",
+        "Nephelium lappaceum",
+        "Nephelium lappaceum fruit",
+        "红毛丹 果实"
+      ],
+      "cultivation": [
+        "rambutan ripe fruit on tree",
+        "rambutan orchard harvest fruit",
+        "Nephelium lappaceum fruit on tree",
+        "rambutan fruit picking"
+      ],
+      "condition": [
+        "ripe rambutan whole fruit close up",
+        "unripe rambutan fruit on plant",
+        "rambutan sliced fruit cross section",
+        "rambutan fruit skin flesh seeds",
+        "rambutan fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "rambutan fruit",
+      "Nephelium lappaceum",
+      "红毛丹",
+      "hairy lychee fruit",
+      "rambutan fruit on tree",
+      "rambutan sliced fruit",
+      "rambutan harvest"
+    ],
+    "gbif_taxon_name": "Nephelium lappaceum",
+    "inat_taxon_name": "Nephelium lappaceum"
+  },
+  "durian": {
+    "display_name": "榴莲",
+    "output_subdir": "durian",
+    "scientific_name": "Durio zibethinus",
+    "search_keywords": {
+      "multilingual": [
+        "durian fruit",
+        "榴莲",
+        "king of fruits durian",
+        "Durio zibethinus",
+        "Durio zibethinus fruit",
+        "榴莲 果实"
+      ],
+      "cultivation": [
+        "durian ripe fruit on tree",
+        "durian orchard harvest fruit",
+        "Durio zibethinus fruit on tree",
+        "durian fruit picking"
+      ],
+      "condition": [
+        "ripe durian whole fruit close up",
+        "unripe durian fruit on plant",
+        "durian sliced fruit cross section",
+        "durian fruit skin flesh seeds",
+        "durian fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "durian fruit",
+      "Durio zibethinus",
+      "榴莲",
+      "king of fruits durian",
+      "durian fruit on tree",
+      "durian sliced fruit",
+      "durian harvest"
+    ],
+    "gbif_taxon_name": "Durio zibethinus",
+    "inat_taxon_name": "Durio zibethinus"
+  },
+  "mangosteen": {
+    "display_name": "山竹",
+    "output_subdir": "mangosteen",
+    "scientific_name": "Garcinia mangostana",
+    "search_keywords": {
+      "multilingual": [
+        "mangosteen fruit",
+        "山竹",
+        "purple mangosteen",
+        "Garcinia mangostana",
+        "Garcinia mangostana fruit",
+        "山竹 果实"
+      ],
+      "cultivation": [
+        "mangosteen ripe fruit on tree",
+        "mangosteen orchard harvest fruit",
+        "Garcinia mangostana fruit on tree",
+        "mangosteen fruit picking"
+      ],
+      "condition": [
+        "ripe mangosteen whole fruit close up",
+        "unripe mangosteen fruit on plant",
+        "mangosteen sliced fruit cross section",
+        "mangosteen fruit skin flesh seeds",
+        "mangosteen fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "mangosteen fruit",
+      "Garcinia mangostana",
+      "山竹",
+      "purple mangosteen",
+      "mangosteen fruit on tree",
+      "mangosteen sliced fruit",
+      "mangosteen harvest"
+    ],
+    "gbif_taxon_name": "Garcinia mangostana",
+    "inat_taxon_name": "Garcinia mangostana"
+  },
+  "guava": {
+    "display_name": "番石榴（芭乐）",
+    "output_subdir": "guava",
+    "scientific_name": "Psidium guajava",
+    "search_keywords": {
+      "multilingual": [
+        "guava fruit",
+        "番石榴",
+        "芭乐",
+        "common guava",
+        "Psidium guajava",
+        "Psidium guajava fruit",
+        "番石榴 果实",
+        "芭乐 果实"
+      ],
+      "cultivation": [
+        "guava ripe fruit on tree",
+        "guava orchard harvest fruit",
+        "Psidium guajava fruit on tree",
+        "guava fruit picking"
+      ],
+      "condition": [
+        "ripe guava whole fruit close up",
+        "unripe guava fruit on plant",
+        "guava sliced fruit cross section",
+        "guava fruit skin flesh seeds",
+        "guava fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "guava fruit",
+      "Psidium guajava",
+      "番石榴",
+      "芭乐",
+      "common guava",
+      "guava fruit on tree",
+      "guava sliced fruit",
+      "guava harvest"
+    ],
+    "gbif_taxon_name": "Psidium guajava",
+    "inat_taxon_name": "Psidium guajava"
+  },
+  "strawberry_guava": {
+    "display_name": "草莓番石榴",
+    "output_subdir": "strawberry_guava",
+    "scientific_name": "Psidium cattleyanum",
+    "search_keywords": {
+      "multilingual": [
+        "strawberry guava",
+        "草莓番石榴",
+        "Cattley guava",
+        "Psidium cattleyanum",
+        "strawberry guava fruit",
+        "Psidium cattleyanum fruit",
+        "草莓番石榴 果实"
+      ],
+      "cultivation": [
+        "strawberry guava ripe fruit on tree",
+        "strawberry guava orchard harvest fruit",
+        "Psidium cattleyanum fruit on tree",
+        "strawberry guava fruit picking"
+      ],
+      "condition": [
+        "ripe strawberry guava whole fruit close up",
+        "unripe strawberry guava fruit on plant",
+        "strawberry guava sliced fruit cross section",
+        "strawberry guava fruit skin flesh seeds",
+        "strawberry guava fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "strawberry guava",
+      "Psidium cattleyanum",
+      "草莓番石榴",
+      "Cattley guava",
+      "strawberry guava fruit",
+      "strawberry guava fruit on tree",
+      "strawberry guava sliced fruit",
+      "strawberry guava harvest"
+    ],
+    "gbif_taxon_name": "Psidium cattleyanum",
+    "inat_taxon_name": "Psidium cattleyanum"
+  },
+  "sugar_apple": {
+    "display_name": "释迦（番荔枝）",
+    "output_subdir": "sugar_apple",
+    "scientific_name": "Annona squamosa",
+    "search_keywords": {
+      "multilingual": [
+        "sugar apple fruit",
+        "释迦",
+        "番荔枝",
+        "sweetsop fruit",
+        "Annona squamosa",
+        "Annona squamosa fruit",
+        "释迦 果实",
+        "番荔枝 果实"
+      ],
+      "cultivation": [
+        "sugar apple ripe fruit on tree",
+        "sugar apple orchard harvest fruit",
+        "Annona squamosa fruit on tree",
+        "sugar apple fruit picking"
+      ],
+      "condition": [
+        "ripe sugar apple whole fruit close up",
+        "unripe sugar apple fruit on plant",
+        "sugar apple sliced fruit cross section",
+        "sugar apple fruit skin flesh seeds",
+        "sugar apple fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "sugar apple fruit",
+      "Annona squamosa",
+      "释迦",
+      "番荔枝",
+      "sweetsop fruit",
+      "sugar apple fruit on tree",
+      "sugar apple sliced fruit",
+      "sugar apple harvest"
+    ],
+    "gbif_taxon_name": "Annona squamosa",
+    "inat_taxon_name": "Annona squamosa"
+  },
+  "soursop": {
+    "display_name": "刺果番荔枝",
+    "output_subdir": "soursop",
+    "scientific_name": "Annona muricata",
+    "search_keywords": {
+      "multilingual": [
+        "soursop fruit",
+        "刺果番荔枝",
+        "guanabana fruit",
+        "Annona muricata",
+        "Annona muricata fruit",
+        "刺果番荔枝 果实"
+      ],
+      "cultivation": [
+        "soursop ripe fruit on tree",
+        "soursop orchard harvest fruit",
+        "Annona muricata fruit on tree",
+        "soursop fruit picking"
+      ],
+      "condition": [
+        "ripe soursop whole fruit close up",
+        "unripe soursop fruit on plant",
+        "soursop sliced fruit cross section",
+        "soursop fruit skin flesh seeds",
+        "soursop fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "soursop fruit",
+      "Annona muricata",
+      "刺果番荔枝",
+      "guanabana fruit",
+      "soursop fruit on tree",
+      "soursop sliced fruit",
+      "soursop harvest"
+    ],
+    "gbif_taxon_name": "Annona muricata",
+    "inat_taxon_name": "Annona muricata"
+  },
+  "custard_apple": {
+    "display_name": "牛心番荔枝",
+    "output_subdir": "custard_apple",
+    "scientific_name": "Annona reticulata",
+    "search_keywords": {
+      "multilingual": [
+        "custard apple fruit",
+        "牛心番荔枝",
+        "bullock's heart fruit",
+        "Annona reticulata",
+        "Annona reticulata fruit",
+        "牛心番荔枝 果实"
+      ],
+      "cultivation": [
+        "custard apple ripe fruit on tree",
+        "custard apple orchard harvest fruit",
+        "Annona reticulata fruit on tree",
+        "custard apple fruit picking"
+      ],
+      "condition": [
+        "ripe custard apple whole fruit close up",
+        "unripe custard apple fruit on plant",
+        "custard apple sliced fruit cross section",
+        "custard apple fruit skin flesh seeds",
+        "custard apple fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "custard apple fruit",
+      "Annona reticulata",
+      "牛心番荔枝",
+      "bullock's heart fruit",
+      "custard apple fruit on tree",
+      "custard apple sliced fruit",
+      "custard apple harvest"
+    ],
+    "gbif_taxon_name": "Annona reticulata",
+    "inat_taxon_name": "Annona reticulata"
+  },
+  "cherimoya": {
+    "display_name": "冷磨番荔枝（秘鲁番荔枝）",
+    "output_subdir": "cherimoya",
+    "scientific_name": "Annona cherimola",
+    "search_keywords": {
+      "multilingual": [
+        "cherimoya fruit",
+        "冷磨番荔枝",
+        "秘鲁番荔枝",
+        "Annona cherimola",
+        "Annona cherimola fruit",
+        "冷磨番荔枝 果实",
+        "秘鲁番荔枝 果实"
+      ],
+      "cultivation": [
+        "cherimoya ripe fruit on tree",
+        "cherimoya orchard harvest fruit",
+        "Annona cherimola fruit on tree",
+        "cherimoya fruit picking"
+      ],
+      "condition": [
+        "ripe cherimoya whole fruit close up",
+        "unripe cherimoya fruit on plant",
+        "cherimoya sliced fruit cross section",
+        "cherimoya fruit skin flesh seeds",
+        "cherimoya fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "cherimoya fruit",
+      "Annona cherimola",
+      "冷磨番荔枝",
+      "秘鲁番荔枝",
+      "cherimoya fruit on tree",
+      "cherimoya sliced fruit",
+      "cherimoya harvest"
+    ],
+    "gbif_taxon_name": "Annona cherimola",
+    "inat_taxon_name": "Annona cherimola"
+  },
+  "wax_apple": {
+    "display_name": "莲雾",
+    "output_subdir": "wax_apple",
+    "scientific_name": "Syzygium samarangense",
+    "search_keywords": {
+      "multilingual": [
+        "wax apple fruit",
+        "莲雾",
+        "Java apple fruit",
+        "Syzygium samarangense",
+        "Syzygium samarangense fruit",
+        "莲雾 果实"
+      ],
+      "cultivation": [
+        "wax apple ripe fruit on tree",
+        "wax apple orchard harvest fruit",
+        "Syzygium samarangense fruit on tree",
+        "wax apple fruit picking"
+      ],
+      "condition": [
+        "ripe wax apple whole fruit close up",
+        "unripe wax apple fruit on plant",
+        "wax apple sliced fruit cross section",
+        "wax apple fruit skin flesh seeds",
+        "wax apple fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "wax apple fruit",
+      "Syzygium samarangense",
+      "莲雾",
+      "Java apple fruit",
+      "wax apple fruit on tree",
+      "wax apple sliced fruit",
+      "wax apple harvest"
+    ],
+    "gbif_taxon_name": "Syzygium samarangense",
+    "inat_taxon_name": "Syzygium samarangense"
+  },
+  "rose_apple": {
+    "display_name": "水蒲桃",
+    "output_subdir": "rose_apple",
+    "scientific_name": "Syzygium jambos",
+    "search_keywords": {
+      "multilingual": [
+        "rose apple fruit",
+        "水蒲桃",
+        "蒲桃果",
+        "Syzygium jambos",
+        "Syzygium jambos fruit",
+        "水蒲桃 果实",
+        "蒲桃果 果实"
+      ],
+      "cultivation": [
+        "rose apple ripe fruit on tree",
+        "rose apple orchard harvest fruit",
+        "Syzygium jambos fruit on tree",
+        "rose apple fruit picking"
+      ],
+      "condition": [
+        "ripe rose apple whole fruit close up",
+        "unripe rose apple fruit on plant",
+        "rose apple sliced fruit cross section",
+        "rose apple fruit skin flesh seeds",
+        "rose apple fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "rose apple fruit",
+      "Syzygium jambos",
+      "水蒲桃",
+      "蒲桃果",
+      "rose apple fruit on tree",
+      "rose apple sliced fruit",
+      "rose apple harvest"
+    ],
+    "gbif_taxon_name": "Syzygium jambos",
+    "inat_taxon_name": "Syzygium jambos"
+  },
+  "avocado": {
+    "display_name": "鳄梨（牛油果）",
+    "output_subdir": "avocado",
+    "scientific_name": "Persea americana",
+    "search_keywords": {
+      "multilingual": [
+        "avocado fruit",
+        "鳄梨",
+        "牛油果",
+        "Persea americana",
+        "Persea americana fruit",
+        "鳄梨 果实",
+        "牛油果 果实"
+      ],
+      "cultivation": [
+        "avocado ripe fruit on tree",
+        "avocado orchard harvest fruit",
+        "Persea americana fruit on tree",
+        "avocado fruit picking"
+      ],
+      "condition": [
+        "ripe avocado whole fruit close up",
+        "unripe avocado fruit on plant",
+        "avocado sliced fruit cross section",
+        "avocado fruit skin flesh seeds",
+        "avocado fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "avocado fruit",
+      "Persea americana",
+      "鳄梨",
+      "牛油果",
+      "avocado fruit on tree",
+      "avocado sliced fruit",
+      "avocado harvest"
+    ],
+    "gbif_taxon_name": "Persea americana",
+    "inat_taxon_name": "Persea americana"
+  },
+  "yellow_passion_fruit": {
+    "display_name": "黄百香果",
+    "output_subdir": "yellow_passion_fruit",
+    "scientific_name": "Passiflora edulis f. flavicarpa",
+    "search_keywords": {
+      "multilingual": [
+        "yellow passion fruit",
+        "黄百香果",
+        "yellow passionfruit",
+        "Passiflora edulis f. flavicarpa",
+        "Passiflora edulis f. flavicarpa fruit",
+        "黄百香果 果实"
+      ],
+      "cultivation": [
+        "yellow passion ripe fruit on vine",
+        "yellow passion orchard harvest fruit",
+        "Passiflora edulis f. flavicarpa fruit on vine",
+        "yellow passion fruit picking"
+      ],
+      "condition": [
+        "ripe yellow passion whole fruit close up",
+        "unripe yellow passion fruit on plant",
+        "yellow passion sliced fruit cross section",
+        "yellow passion fruit skin flesh seeds",
+        "yellow passion fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "yellow passion fruit",
+      "Passiflora edulis f. flavicarpa",
+      "黄百香果",
+      "yellow passionfruit",
+      "yellow passion fruit on vine",
+      "yellow passion sliced fruit",
+      "yellow passion harvest"
+    ],
+    "gbif_taxon_name": "Passiflora edulis",
+    "inat_taxon_name": "Passiflora edulis"
+  },
+  "jackfruit": {
+    "display_name": "菠萝蜜",
+    "output_subdir": "jackfruit",
+    "scientific_name": "Artocarpus heterophyllus",
+    "search_keywords": {
+      "multilingual": [
+        "jackfruit",
+        "菠萝蜜",
+        "jack tree fruit",
+        "Artocarpus heterophyllus",
+        "jackfruit fruit",
+        "Artocarpus heterophyllus fruit",
+        "菠萝蜜 果实"
+      ],
+      "cultivation": [
+        "jackfruit ripe fruit on tree",
+        "jackfruit orchard harvest fruit",
+        "Artocarpus heterophyllus fruit on tree",
+        "jackfruit fruit picking"
+      ],
+      "condition": [
+        "ripe jackfruit whole fruit close up",
+        "unripe jackfruit fruit on plant",
+        "jackfruit sliced fruit cross section",
+        "jackfruit fruit skin flesh seeds",
+        "jackfruit fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "jackfruit",
+      "Artocarpus heterophyllus",
+      "菠萝蜜",
+      "jack tree fruit",
+      "jackfruit fruit",
+      "jackfruit fruit on tree",
+      "jackfruit sliced fruit",
+      "jackfruit harvest"
+    ],
+    "gbif_taxon_name": "Artocarpus heterophyllus",
+    "inat_taxon_name": "Artocarpus heterophyllus"
+  },
+  "breadfruit": {
+    "display_name": "面包果",
+    "output_subdir": "breadfruit",
+    "scientific_name": "Artocarpus altilis",
+    "search_keywords": {
+      "multilingual": [
+        "breadfruit",
+        "面包果",
+        "bread fruit",
+        "Artocarpus altilis",
+        "breadfruit fruit",
+        "Artocarpus altilis fruit",
+        "面包果 果实"
+      ],
+      "cultivation": [
+        "breadfruit ripe fruit on tree",
+        "breadfruit orchard harvest fruit",
+        "Artocarpus altilis fruit on tree",
+        "breadfruit fruit picking"
+      ],
+      "condition": [
+        "ripe breadfruit whole fruit close up",
+        "unripe breadfruit fruit on plant",
+        "breadfruit sliced fruit cross section",
+        "breadfruit fruit skin flesh seeds",
+        "breadfruit fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "breadfruit",
+      "Artocarpus altilis",
+      "面包果",
+      "bread fruit",
+      "breadfruit fruit",
+      "breadfruit fruit on tree",
+      "breadfruit sliced fruit",
+      "breadfruit harvest"
+    ],
+    "gbif_taxon_name": "Artocarpus altilis",
+    "inat_taxon_name": "Artocarpus altilis"
+  },
+  "cempedak": {
+    "display_name": "榴莲蜜",
+    "output_subdir": "cempedak",
+    "scientific_name": "Artocarpus integer",
+    "search_keywords": {
+      "multilingual": [
+        "cempedak fruit",
+        "榴莲蜜",
+        "chempedak fruit",
+        "Artocarpus integer",
+        "Artocarpus integer fruit",
+        "榴莲蜜 果实"
+      ],
+      "cultivation": [
+        "cempedak ripe fruit on tree",
+        "cempedak orchard harvest fruit",
+        "Artocarpus integer fruit on tree",
+        "cempedak fruit picking"
+      ],
+      "condition": [
+        "ripe cempedak whole fruit close up",
+        "unripe cempedak fruit on plant",
+        "cempedak sliced fruit cross section",
+        "cempedak fruit skin flesh seeds",
+        "cempedak fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "cempedak fruit",
+      "Artocarpus integer",
+      "榴莲蜜",
+      "chempedak fruit",
+      "cempedak fruit on tree",
+      "cempedak sliced fruit",
+      "cempedak harvest"
+    ],
+    "gbif_taxon_name": "Artocarpus integer",
+    "inat_taxon_name": "Artocarpus integer"
+  },
+  "bilimbi": {
+    "display_name": "三敛（酸杨桃）",
+    "output_subdir": "bilimbi",
+    "scientific_name": "Averrhoa bilimbi",
+    "search_keywords": {
+      "multilingual": [
+        "bilimbi fruit",
+        "三敛",
+        "酸杨桃",
+        "cucumber tree fruit",
+        "Averrhoa bilimbi",
+        "Averrhoa bilimbi fruit",
+        "三敛 果实",
+        "酸杨桃 果实"
+      ],
+      "cultivation": [
+        "bilimbi ripe fruit on tree",
+        "bilimbi orchard harvest fruit",
+        "Averrhoa bilimbi fruit on tree",
+        "bilimbi fruit picking"
+      ],
+      "condition": [
+        "ripe bilimbi whole fruit close up",
+        "unripe bilimbi fruit on plant",
+        "bilimbi sliced fruit cross section",
+        "bilimbi fruit skin flesh seeds",
+        "bilimbi fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "bilimbi fruit",
+      "Averrhoa bilimbi",
+      "三敛",
+      "酸杨桃",
+      "cucumber tree fruit",
+      "bilimbi fruit on tree",
+      "bilimbi sliced fruit",
+      "bilimbi harvest"
+    ],
+    "gbif_taxon_name": "Averrhoa bilimbi",
+    "inat_taxon_name": "Averrhoa bilimbi"
+  },
+  "sapodilla": {
+    "display_name": "人心果",
+    "output_subdir": "sapodilla",
+    "scientific_name": "Manilkara zapota",
+    "search_keywords": {
+      "multilingual": [
+        "sapodilla fruit",
+        "人心果",
+        "chikoo fruit",
+        "Manilkara zapota",
+        "Manilkara zapota fruit",
+        "人心果 果实"
+      ],
+      "cultivation": [
+        "sapodilla ripe fruit on tree",
+        "sapodilla orchard harvest fruit",
+        "Manilkara zapota fruit on tree",
+        "sapodilla fruit picking"
+      ],
+      "condition": [
+        "ripe sapodilla whole fruit close up",
+        "unripe sapodilla fruit on plant",
+        "sapodilla sliced fruit cross section",
+        "sapodilla fruit skin flesh seeds",
+        "sapodilla fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "sapodilla fruit",
+      "Manilkara zapota",
+      "人心果",
+      "chikoo fruit",
+      "sapodilla fruit on tree",
+      "sapodilla sliced fruit",
+      "sapodilla harvest"
+    ],
+    "gbif_taxon_name": "Manilkara zapota",
+    "inat_taxon_name": "Manilkara zapota"
+  },
+  "canistel": {
+    "display_name": "蛋黄果",
+    "output_subdir": "canistel",
+    "scientific_name": "Pouteria campechiana",
+    "search_keywords": {
+      "multilingual": [
+        "canistel fruit",
+        "蛋黄果",
+        "eggfruit",
+        "Pouteria campechiana",
+        "Pouteria campechiana fruit",
+        "蛋黄果 果实"
+      ],
+      "cultivation": [
+        "canistel ripe fruit on tree",
+        "canistel orchard harvest fruit",
+        "Pouteria campechiana fruit on tree",
+        "canistel fruit picking"
+      ],
+      "condition": [
+        "ripe canistel whole fruit close up",
+        "unripe canistel fruit on plant",
+        "canistel sliced fruit cross section",
+        "canistel fruit skin flesh seeds",
+        "canistel fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "canistel fruit",
+      "Pouteria campechiana",
+      "蛋黄果",
+      "eggfruit",
+      "canistel fruit on tree",
+      "canistel sliced fruit",
+      "canistel harvest"
+    ],
+    "gbif_taxon_name": "Pouteria campechiana",
+    "inat_taxon_name": "Pouteria campechiana"
+  },
+  "abiu": {
+    "display_name": "黄晶果（雅美果）",
+    "output_subdir": "abiu",
+    "scientific_name": "Pouteria caimito",
+    "search_keywords": {
+      "multilingual": [
+        "abiu fruit",
+        "黄晶果",
+        "雅美果",
+        "Pouteria caimito",
+        "Pouteria caimito fruit",
+        "黄晶果 果实",
+        "雅美果 果实"
+      ],
+      "cultivation": [
+        "abiu ripe fruit on tree",
+        "abiu orchard harvest fruit",
+        "Pouteria caimito fruit on tree",
+        "abiu fruit picking"
+      ],
+      "condition": [
+        "ripe abiu whole fruit close up",
+        "unripe abiu fruit on plant",
+        "abiu sliced fruit cross section",
+        "abiu fruit skin flesh seeds",
+        "abiu fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "abiu fruit",
+      "Pouteria caimito",
+      "黄晶果",
+      "雅美果",
+      "abiu fruit on tree",
+      "abiu sliced fruit",
+      "abiu harvest"
+    ],
+    "gbif_taxon_name": "Pouteria caimito",
+    "inat_taxon_name": "Pouteria caimito"
+  },
+  "mamey_sapote": {
+    "display_name": "马美杏（马米果）",
+    "output_subdir": "mamey_sapote",
+    "scientific_name": "Pouteria sapota",
+    "search_keywords": {
+      "multilingual": [
+        "mamey sapote fruit",
+        "马美杏",
+        "马米果",
+        "Pouteria sapota",
+        "Pouteria sapota fruit",
+        "马美杏 果实",
+        "马米果 果实"
+      ],
+      "cultivation": [
+        "mamey sapote ripe fruit on tree",
+        "mamey sapote orchard harvest fruit",
+        "Pouteria sapota fruit on tree",
+        "mamey sapote fruit picking"
+      ],
+      "condition": [
+        "ripe mamey sapote whole fruit close up",
+        "unripe mamey sapote fruit on plant",
+        "mamey sapote sliced fruit cross section",
+        "mamey sapote fruit skin flesh seeds",
+        "mamey sapote fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "mamey sapote fruit",
+      "Pouteria sapota",
+      "马美杏",
+      "马米果",
+      "mamey sapote fruit on tree",
+      "mamey sapote sliced fruit",
+      "mamey sapote harvest"
+    ],
+    "gbif_taxon_name": "Pouteria sapota",
+    "inat_taxon_name": "Pouteria sapota"
+  },
+  "langsat": {
+    "display_name": "龙宫果（兰撒）",
+    "output_subdir": "langsat",
+    "scientific_name": "Lansium parasiticum",
+    "search_keywords": {
+      "multilingual": [
+        "langsat fruit",
+        "龙宫果",
+        "兰撒",
+        "lanzones fruit",
+        "Lansium parasiticum",
+        "Lansium parasiticum fruit",
+        "龙宫果 果实",
+        "兰撒 果实"
+      ],
+      "cultivation": [
+        "langsat ripe fruit on tree",
+        "langsat orchard harvest fruit",
+        "Lansium parasiticum fruit on tree",
+        "langsat fruit picking"
+      ],
+      "condition": [
+        "ripe langsat whole fruit close up",
+        "unripe langsat fruit on plant",
+        "langsat sliced fruit cross section",
+        "langsat fruit skin flesh seeds",
+        "langsat fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "langsat fruit",
+      "Lansium parasiticum",
+      "龙宫果",
+      "兰撒",
+      "lanzones fruit",
+      "langsat fruit on tree",
+      "langsat sliced fruit",
+      "langsat harvest"
+    ],
+    "gbif_taxon_name": "Lansium parasiticum",
+    "inat_taxon_name": "Lansium parasiticum"
+  },
+  "snake_fruit": {
+    "display_name": "蛇皮果",
+    "output_subdir": "snake_fruit",
+    "scientific_name": "Salacca zalacca",
+    "search_keywords": {
+      "multilingual": [
+        "snake fruit",
+        "蛇皮果",
+        "salak fruit",
+        "Salacca zalacca",
+        "Salacca zalacca fruit",
+        "蛇皮果 果实"
+      ],
+      "cultivation": [
+        "snake ripe fruit on tree",
+        "snake orchard harvest fruit",
+        "Salacca zalacca fruit on tree",
+        "snake fruit picking"
+      ],
+      "condition": [
+        "ripe snake whole fruit close up",
+        "unripe snake fruit on plant",
+        "snake sliced fruit cross section",
+        "snake fruit skin flesh seeds",
+        "snake fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "snake fruit",
+      "Salacca zalacca",
+      "蛇皮果",
+      "salak fruit",
+      "snake fruit on tree",
+      "snake sliced fruit",
+      "snake harvest"
+    ],
+    "gbif_taxon_name": "Salacca zalacca",
+    "inat_taxon_name": "Salacca zalacca"
+  },
+  "tamarind": {
+    "display_name": "罗望子（酸角）",
+    "output_subdir": "tamarind",
+    "scientific_name": "Tamarindus indica",
+    "search_keywords": {
+      "multilingual": [
+        "tamarind fruit",
+        "罗望子",
+        "酸角",
+        "tamarind pods",
+        "Tamarindus indica",
+        "Tamarindus indica fruit",
+        "罗望子 果实",
+        "酸角 果实"
+      ],
+      "cultivation": [
+        "tamarind ripe fruit on tree",
+        "tamarind orchard harvest fruit",
+        "Tamarindus indica fruit on tree",
+        "tamarind fruit picking"
+      ],
+      "condition": [
+        "ripe tamarind whole fruit close up",
+        "unripe tamarind fruit on plant",
+        "tamarind sliced fruit cross section",
+        "tamarind fruit skin flesh seeds",
+        "tamarind fresh fruit market"
+      ]
+    },
+    "flickr_keywords": [
+      "tamarind fruit",
+      "Tamarindus indica",
+      "罗望子",
+      "酸角",
+      "tamarind pods",
+      "tamarind fruit on tree",
+      "tamarind sliced fruit",
+      "tamarind harvest"
+    ],
+    "gbif_taxon_name": "Tamarindus indica",
+    "inat_taxon_name": "Tamarindus indica"
+  }
+}

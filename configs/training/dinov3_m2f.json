@@ -1,0 +1,30 @@
+{
+  "common": {
+    "patience": 5,
+    "weight_decay": 0.05,
+    "train_short_edge": [
+      480,
+      800
+    ],
+    "max_long_edge": 1024
+  },
+  "pre": {
+    "epochs": 1,
+    "global_batch": 64,
+    "lr": 0.0001,
+    "backbone_lr": 1e-05,
+    "training_images": 1500000
+  },
+  "mid": {
+    "epochs": 20,
+    "global_batch": 96,
+    "lr": 5e-05,
+    "backbone_lr": 0
+  },
+  "post": {
+    "epochs": 20,
+    "global_batch": 96,
+    "lr": 5e-05,
+    "backbone_lr": 0
+  }
+}

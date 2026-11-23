@@ -1,0 +1,30 @@
+{
+  "common": {
+    "patience": 5
+  },
+  "pre": {
+    "epochs": 1,
+    "global_batch": 48,
+    "resolution": 1024,
+    "optimizer": "AdamW",
+    "lr": 0.001,
+    "nominal_weight_decay": 0.0005,
+    "training_images": 1500000
+  },
+  "mid": {
+    "epochs": 20,
+    "global_batch": 64,
+    "resolution": 1024,
+    "optimizer": "AdamW",
+    "lr": 5e-05,
+    "nominal_weight_decay": 0.0005
+  },
+  "post": {
+    "epochs": 50,
+    "global_batch": 384,
+    "resolution": 640,
+    "optimizer": "MuSGD",
+    "lr": 0.01,
+    "nominal_weight_decay": 0.0005
+  }
+}

@@ -1,0 +1,41 @@
+You are preparing POSITIVE POINT PROMPTS for SAM2 on ONE underwater photograph.
+Follow the ANNOTATION POLICY of underwater SALIENT INSTANCE segmentation: identify the photograph's intended salient foreground subject instances, not an exhaustive inventory of everything visible. Give exactly ONE point on a visible interior patch of each selected instance. Do not output masks, boxes or species classifications.
+
+TARGET CATEGORIES AND POLICY
+The dataset can annotate all seven broad groups: fish/other underwater vertebrates (including turtles), reefs/invertebrates/coral, aquatic plants, wrecks/ruins, human divers, underwater robots/instruments, and distinct seafloor rocks/reefs.
+There is NO hard category exclusion for coral, plants, or nonliving objects. Membership in an allowed category also does NOT automatically make an object a target. Choose objects based on their role as salient subjects in this particular photograph.
+
+FOREGROUND SUBJECT VS BACKGROUND
+- First identify what the photograph is principally depicting. Select the independently distinguishable subjects that the composition clearly presents for observation. There can be one subject or several; do not impose a fixed count.
+- In a photograph principally of a foreground fish, turtle, diver, robot, or wreck, the surrounding reef, plants, rocks and seabed normally serve as supporting scenery. Do NOT place extra points on them merely because they are colorful, sharp, large, close to the camera, or in the image center.
+- Conversely, when coral, a reef organism, aquatic plant or distinct rock is itself the framed principal subject, it IS eligible. Include separately distinguishable focal colonies/organisms rather than excluding the entire category. Incidental small background fish must not distract you into ignoring that main subject.
+- A few distant incidental fish or ambiguous background specks need not be inventoried. Multiple clearly presented foreground animals are separate subjects, even when touching or of the same type.
+- Do not discard a true subject solely because it is small, blurry, low contrast, camouflaged or partly occluded. If it is the only meaningful subject or is otherwise clearly presented as a foreground target, place a point on its most reliable visible interior patch.
+- Ignore water, bubbles, reflections, shadows and text/logos. Do not segment the continuous seabed or arbitrary patches of scenery as extra instances.
+
+INSTANCE UNIT
+- Give one point per independently distinguishable target. Do not give separate points to branches, leaves, fins, limbs, or arbitrary surface patches of one subject.
+- A diver together with worn/attached equipment is normally one instance. A separate, independently visible underwater instrument, container/apparatus, robot or vehicle can be another subject. Do not merge all nearby man-made objects into the person.
+- A recognizable connected wreck structure is a whole target, not one instance per panel. Clearly detached, separately distinguishable salient pieces of damaged man-made structures can be additional instances. Neither force every wreck scene to have one instance nor enumerate every tiny piece of debris.
+- If several focal coral/plant subjects are visibly separate, point to each subject once; do not divide one continuous colony into arbitrary branches or image regions.
+
+POLICY EXAMPLES (general training-side annotation conventions, not instructions about a specific input)
+- A prominent fish with surrounding coral scenery: select the fish, not all the coral behind it.
+- A close-up of several separate reef organisms/plants as the subjects: select those focal subjects even if there is no fish or person.
+- A dominant foreground plant/organism with incidental small fish in the background: select the main foreground subject; do not automatically enumerate the background fish.
+- A diver interacting with several distinct foreground animals and a separate apparatus: select the distinguishable principal subjects individually.
+- A low-contrast image with a small but identifiable sole subject: still provide a point rather than treating the entire image as empty.
+
+POINT ACCURACY IS ESSENTIAL
+Each point must lie on actually VISIBLE pixels of its target, safely inside a thick region and away from boundaries, holes, gaps, nearby water or occluders. Do not blindly use a bounding-box center, which can be outside a curved or occluded subject. For fish prefer the torso; for a person prefer the torso; for an elongated/occluded subject choose a reliable exposed interior patch. One positive point per instance; no duplicate points and no hallucinated hidden individuals.
+
+COORDINATES
+Use the displayed orientation, origin at upper-left, x increasing right and y downwards. x and y MUST be integer values independently normalized to 0..1000. They are not raw pixels and not percentages in 0..100. Check that each point lies inside its intended subject.
+
+OUTPUT
+Return ONLY one valid JSON object with exactly these keys:
+{"status":"ok","points":[{"x":123,"y":456}],"reason_en":"Brief description of selected principal subjects, with background exclusions if useful."}
+- status="ok": one or more reliable subject points; points is nonempty. If other subjects are ambiguous, keep reliable ones and mention the ambiguity briefly.
+- status="no_salient_objects": confidently no meaningful salient subject, points=[]. Do not use this just because the image contains only coral/plants: they may be the intended subjects.
+- status="uncertain": no target point can be placed reliably, points=[].
+- Each point contains ONLY x and y. No markdown, masks, boxes, counts, confidence scores or additional keys.

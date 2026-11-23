@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "seganyfruit"
+version = "0.1.0"
+description = "SegAnyFruit: data collection, automatic annotation, BLOOM augmentation, and Pre-Mid-Post training"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24,<2", "Pillow>=9.5", "requests>=2.31", "pycocotools>=2.0.7", "PyYAML>=6"]
+
+[project.scripts]
+saf-collect = "saf.collection.crawl:main"
+saf-annotate = "saf.annotation.annotate:main"
+saf-bloom = "saf.bloom.generate:main"
+saf-train = "saf.training.launch:main"
+
+[tool.setuptools.packages.find]
+include = ["saf*"]
+
+[tool.setuptools.package-data]
+"saf.annotation" = ["prompts/*.txt"]

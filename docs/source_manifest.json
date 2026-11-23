@@ -1,0 +1,166 @@
+{
+  "format_version": 1,
+  "scope": "Packaged modules and illustrated assets; paths are relative to the repository root.",
+  "entries": [
+    {
+      "path": "configs/fruits/webfruits.json",
+      "description": "Materialized merged query configuration; all query terms preserved.",
+      "sha256": "03e9b78e1871c0c0a546ced38bb0b9d05f88a9ca18e2a3396db3be9d668a504e"
+    },
+    {
+      "path": "configs/fruits/webood.json",
+      "description": "Materialized merged query configuration; all query terms preserved.",
+      "sha256": "81deb18b75feebba7094379244c7f55fdfc76d63d5fdbb204694cd66854a29ee"
+    },
+    {
+      "path": "saf/collection/sources/search.py",
+      "description": "Portable collection entry point; English comments and documentation; original multilingual queries retained.",
+      "sha256": "6835b7b6d5b715cb7980a23f6324dbf8cf03115d11539270eb7464180e6fd3d2"
+    },
+    {
+      "path": "saf/collection/sources/gbif.py",
+      "description": "Portable collection entry point; English comments and documentation; original multilingual queries retained.",
+      "sha256": "cbdef1693ceb8029bfb1beff00f4917c9aefd9350b9e5f5239426a3d75a66d80"
+    },
+    {
+      "path": "saf/collection/sources/inaturalist.py",
+      "description": "Portable collection entry point; English comments and documentation; original multilingual queries retained.",
+      "sha256": "1076a1de240aa0e067c2686de8dbec758c6f9ae452279c926b76e65b2d3f6c72"
+    },
+    {
+      "path": "saf/annotation/prompts/original.txt",
+      "description": "PROMPT_V2 with recorded normalized-coordinate clause.",
+      "sha256": "6b1d10a3e39a99840ab389d3085031952bd6396832e5dc39dc4c981e37e38c73"
+    },
+    {
+      "path": "saf/bloom/prompt_bank.py",
+      "description": "Extracted pure 20-condition prompt functions; runtime transport replaced.",
+      "sha256": "837b65ed0619638953c44163aedfa9cad533b8358d425028bb02f3aefe980d75"
+    },
+    {
+      "path": "saf/training/dino/d2_dinov3.py",
+      "description": "Configurable upstream/weight paths; preserved backbone/adapter architecture.",
+      "sha256": "e4abe7982b160cf9df294e643cc24998b650c8be4593d680229b3c0bbd6dc77c"
+    },
+    {
+      "path": "saf/training/dino/checkpoint_compat.py",
+      "description": "Configurable upstream/weight paths; preserved backbone/adapter architecture.",
+      "sha256": "fe9ae4fb1572986aefc6711457342e183b53c1c0fca149df13a8b4b6c999b5bf"
+    },
+    {
+      "path": "saf/training/dino/backbone_adapter.py",
+      "description": "Configurable upstream/weight paths; preserved backbone/adapter architecture.",
+      "sha256": "6a3b75c5c3d48a36533d33073a6bfe75be47b4eb57e9d24c2d3a6617e389b53e"
+    },
+    {
+      "path": "saf/training/dino/architecture.py",
+      "description": "Extracted architecture/configuration functions; portable training runner supplied.",
+      "sha256": "e5eb167f298a5b934be00db80bd2dcbcbce2225b400b16d3b3ad91ede4d44310"
+    },
+    {
+      "path": "assets/overview.png",
+      "description": "Paper figure rendered as PNG for direct display in the README.",
+      "sha256": "82ef76bf6db1c116b7293b36fb47812a12cf2f722e02a0b55f6a2f81093d2faa"
+    },
+    {
+      "path": "assets/datasets.png",
+      "description": "Paper figure rendered as PNG for direct display in the README.",
+      "sha256": "82b8179484bb6d686e0b9850283268a748d57cd5341d7cd3255c505798e928e0"
+    },
+    {
+      "path": "assets/bloom.png",
+      "description": "Rendered supplemental BLOOM figure.",
+      "sha256": "4f7ea861a366416baadb4aa6eca6f388627084e5a5d7f652350220ea3c005042"
+    },
+    {
+      "path": "configs/bloom_profiles.json",
+      "description": "Extracted species morphology profiles; endpoint, source-image paths and credentials excluded.",
+      "sha256": "bdb9aab3061eaa8054cc2a2f7447ec2f898344b2025586424ffa6e93675f5f90"
+    },
+    {
+      "path": "saf/annotation/prompts/underwater.txt",
+      "description": "Copied task-specific prompt.",
+      "sha256": "d9560aeaf567a36fc26f0e3e2b74760794b87a812425290c71e548c53dbcd086"
+    },
+    {
+      "path": "docs/results.md",
+      "description": "Selected Table 1 SAF results transcribed; no paper text or author block copied.",
+      "sha256": "c25c8d04528238621596b8479bbb4cd6b24a62a5c31268c3cb22411d9998d4b8"
+    },
+    {
+      "path": "assets/in_domain_01.mp4",
+      "description": "Byte-identical copy of the demonstration video; no trimming, re-encoding or frame-rate change.",
+      "sha256": "61724cad1a8972bb481cdce1afdd98fbc55cf9732f9097c14c4666375be9d765"
+    },
+    {
+      "path": "assets/in_domain_02.mp4",
+      "description": "Byte-identical copy of the demonstration video; no trimming, re-encoding or frame-rate change.",
+      "sha256": "be2c34449b3c183086a60d77feaf4b76448535f6b01d59a934bd4cade296b81c"
+    },
+    {
+      "path": "assets/in_domain_03.mp4",
+      "description": "Byte-identical copy of the demonstration video; no trimming, re-encoding or frame-rate change.",
+      "sha256": "98091643ca1f5a1fdfe7f9e46ce2104bba1ad52e73dda57fea5e7d08e8e35632"
+    },
+    {
+      "path": "assets/in_domain_04.mp4",
+      "description": "Byte-identical copy of the demonstration video; no trimming, re-encoding or frame-rate change.",
+      "sha256": "4fefdc62931f73bec76bb1b04924d9d344dc4ca8f1acb429cb8ecc1622c501da"
+    },
+    {
+      "path": "assets/ood_01.mp4",
+      "description": "Byte-identical copy of the demonstration video; no trimming, re-encoding or frame-rate change.",
+      "sha256": "6692faf9dae70fa6ecf7b15e82f91cab6130d7d3b6af0da786403713ff44bcb2"
+    },
+    {
+      "path": "assets/ood_02.mp4",
+      "description": "Byte-identical copy of the demonstration video; no trimming, re-encoding or frame-rate change.",
+      "sha256": "a7b79ece3679f9b6d7db5f90e7d19aaaac2a65fd4eee4b1aef8a22e67c9b622d"
+    },
+    {
+      "path": "assets/ood_03.mp4",
+      "description": "Byte-identical copy of the demonstration video; no trimming, re-encoding or frame-rate change.",
+      "sha256": "11e625727f9b3a746ec9db39f8a7799d60d29d223a450db7a817441eca1c4723"
+    },
+    {
+      "path": "assets/in_domain_ood_comparison.png",
+      "description": "2200-pixel README preview rendered from the supplied PDF.",
+      "sha256": "94d75b010b459ed972d4bb72c4f1b35179986eb59f1baea8972babab7a46b3c8"
+    },
+    {
+      "path": "assets/in_domain_01.gif",
+      "description": "Four-second looping GIF from the supplied compressed MP4, starting at 1 second; 8 fps, within 420x320 pixels, preserved aspect ratio.",
+      "sha256": "b61c358161c066410f750151d30751cdc741a562549e643533b0a2f5aa6fef31"
+    },
+    {
+      "path": "assets/in_domain_02.gif",
+      "description": "Four-second looping GIF from the supplied compressed MP4, starting at 1 second; 8 fps, within 420x320 pixels, preserved aspect ratio.",
+      "sha256": "391fe4f6e69e58b49332a4cc90c78b5ca6bf9cb01968a6a5c4a2963a5936e8f1"
+    },
+    {
+      "path": "assets/in_domain_03.gif",
+      "description": "Four-second looping GIF from the supplied compressed MP4, starting at 1 second; 8 fps, within 420x320 pixels, preserved aspect ratio.",
+      "sha256": "f822d9c22dca9df4fc253b781a9f0dcd8f5060ad14a97d48d3f1cf6856d94b90"
+    },
+    {
+      "path": "assets/in_domain_04.gif",
+      "description": "Four-second looping GIF from the supplied compressed MP4, starting at 1 second; 8 fps, within 420x320 pixels, preserved aspect ratio.",
+      "sha256": "b823e4da4fc399b4406aba28e040eee19faf103fb46d658281f9d71279d36d3a"
+    },
+    {
+      "path": "assets/ood_01.gif",
+      "description": "Four-second looping GIF from the supplied compressed MP4, starting at 1 second; 8 fps, within 420x320 pixels, preserved aspect ratio.",
+      "sha256": "37a01c9a76388d601e2c6754ae10ab50210dd1dd48e9b5cb5b09b952885b090c"
+    },
+    {
+      "path": "assets/ood_02.gif",
+      "description": "Four-second looping GIF from the supplied compressed MP4, starting at 1 second; 8 fps, within 420x320 pixels, preserved aspect ratio.",
+      "sha256": "715cb20c2a5372a345cc01fa4d1313a4b2ce0da6949a1f0471aa6a60cfd3d4ae"
+    },
+    {
+      "path": "assets/ood_03.gif",
+      "description": "Four-second looping GIF from the supplied compressed MP4, starting at 1 second; 8 fps, within 420x320 pixels, preserved aspect ratio.",
+      "sha256": "8982233ec75818c42b0dbbf68e26012233716b67b1cbb44075decf81d3ce578a"
+    }
+  ]
+}

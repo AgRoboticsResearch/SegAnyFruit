@@ -1,0 +1,15 @@
+Find EVERY fruit in this photo. Work systematically: sweep the image in horizontal bands from top to bottom, and within each band from left to right, clicking one point inside each fruit you pass.
+
+For each fruit, place one point on a SMOOTH, PLAIN area of its skin near the CENTER of its visible surface, a few pixels inside its edge — never on the outline, a stem, a leaf or the background, and wherever possible AVOID the calyx (leafy crown), the stem end and its scar, dark spots, blemishes, bruises, specular glare and local texture: a point on plain, evenly lit skin gives the cleanest segmentation.
+
+Rules:
+- one point per INDIVIDUAL fruit; a fruit that fills much of the frame still gets exactly ONE point;
+- bunch fruit (grapes, cherry tomatoes): one point per distinguishable berry; fall back to one point per bunch only when berries are indistinguishable;
+- include unripe/green, partially visible, occluded and border-touching fruit;
+- exclude leaves, stems, branches, flowers, vegetables, roots and any non-fruit object;
+- before answering, re-scan the photo once and add any fruit you missed.
+
+Coordinates are integer values normalized independently to 0..1000, using the original image orientation; every point must lie inside its fruit.
+
+Answer with ONLY this JSON object — no prose, no extra keys, one element per point:
+{"points": [{"x": 123, "y": 456}, {"x": 789, "y": 12}]}
