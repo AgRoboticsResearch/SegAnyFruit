@@ -95,3 +95,53 @@ expand.onclick=async()=>{
 };
 document.addEventListener('fullscreenchange',expandedLabel);
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){plateView.classList.remove('expanded');expandedLabel();}});
+
+for (const clip of document.querySelectorAll('.fieldclip')) {
+  const frame = clip.querySelector('.fieldframe');
+  const canvas = frame.querySelector('canvas');
+  const ctx = canvas.getContext('2d');
+  const video = clip.querySelector('video');
+  const range = clip.querySelector('input');
+  const button = clip.querySelector('button');
+  const poster = new Image();
+  let animation;
+  function draw() {
+    const source = video.readyState >= 2 ? video : poster;
+    const w = (source.videoWidth || source.naturalWidth) / 2;
+    const h = source.videoHeight || source.naturalHeight;
+    if (!w || !h || !frame.clientWidth) return;
+    const scale = Math.min(devicePixelRatio || 1, 2);
+    const cw = Math.round(frame.clientWidth * scale), ch = Math.round(frame.clientHeight * scale);
+    if (canvas.width !== cw || canvas.height !== ch) {
+      canvas.width = cw;
+      canvas.height = ch;
+    }
+    const zoom = Math.min(cw / w, ch / h);
+    const dw = w * zoom, dh = h * zoom, x = (cw-dw)/2, y = (ch-dh)/2;
+    ctx.drawImage(source, w, 0, w, h, x, y, dw, dh);
+    ctx.save();
+    ctx.beginPath();
+    ctx.rect(0, 0, cw * range.valueAsNumber / 100, ch);
+    ctx.clip();
+    ctx.drawImage(source, 0, 0, w, h, x, y, dw, dh);
+    ctx.restore();
+  }
+  function tick() {
+    draw();
+    if (!video.paused) animation = requestAnimationFrame(tick);
+  }
+  range.oninput = () => {
+    frame.style.setProperty('--split', range.value + '%');
+    draw();
+  };
+  poster.onload = draw;
+  poster.src = video.getAttribute('src').replace(/\.mp4$/, '.jpg');
+  button.onclick = () => video.paused ? video.play().catch(() => {button.textContent='Retry';}) : video.pause();
+  for (const event of ['play', 'pause']) video.addEventListener(event, () => {
+    cancelAnimationFrame(animation);
+    button.textContent = video.paused ? 'Play' : 'Pause';
+    button.setAttribute('aria-label', button.textContent + ' ' + canvas.getAttribute('aria-label').split(',')[0]);
+    tick();
+  });
+  new ResizeObserver(draw).observe(frame);
+}
